@@ -2,10 +2,14 @@
 [Map105]
 Aníbal, es el Líder del Gimnasio de estos lares. \nPelea con sus fornidos y definidos músculos más que con sus Pokémon... una suerte que el reglamento prohíba que le pegue a sus contrincantes.
 Aníbal, es el Líder del Gimnasio de estos lares. \nPelea con sus fornidos y definidos músculos más que con sus Pokémon... una suerte que el reglamento prohíba que le pegue a sus contrincantes.
-Esta melodía me recuerda las olas del mar.
-Esta melodía me recuerda las olas del mar.
 \w[signskin2]\C[10]Ciudad Orquídea.\nRodeada de agitadas aguas.
 \w[signskin2]\C[10]Ciudad Orquídea.\nRodeada de agitadas aguas.
+Esta melodía me recuerda las olas del mar.
+Esta melodía me recuerda las olas del mar.
+De aquí a Ciudad Olivo hay varias islas.\nDicen que ahí vive una criatura mítica de algún tipo.
+De aquí a Ciudad Olivo hay varias islas.\nDicen que ahí vive una criatura mítica de algún tipo.
+Aunque bueno, toda leyenda por estos lugares no suele ser más que un engañabobos.\nLas verdaderas leyendas están en lugares como Ciudad Iris.
+Aunque bueno, toda leyenda por estos lugares no suele ser más que un engañabobos.\nLas verdaderas leyendas están en lugares como Ciudad Iris.
 Hace mucho tiempo, las Islas Remolino eran una sola isla.\nSin embargo, las dos regiones que la formaban entraron en guerra.
 Hace mucho tiempo, las Islas Remolino eran una sola isla.\nSin embargo, las dos regiones que la formaban entraron en guerra.
 Eso colmó la paciencia de Lugia, el protector de la isla, que lanzó un rayo sobre la isla y la dividió en cuatro.
@@ -14,24 +18,10 @@ Lugia, se retiró al fondo de la cascada y nunca más se le ha vuelto a ver...
 Lugia, se retiró al fondo de la cascada y nunca más se le ha vuelto a ver...
 Si un humano que haya afianzado los lazos con sus Pokémon le entregara a Lugia un objeto que le pertenece, quizá entonces se presentaría ante él.
 Si un humano que haya afianzado los lazos con sus Pokémon le entregara a Lugia un objeto que le pertenece, quizá entonces se presentaría ante él.
-De aquí a Ciudad Olivo hay varias islas.\nDicen que ahí vive una criatura mítica de algún tipo.
-De aquí a Ciudad Olivo hay varias islas.\nDicen que ahí vive una criatura mítica de algún tipo.
-Aunque bueno, toda leyenda por estos lugares no suele ser más que un engañabobos.\nLas verdaderas leyendas están en lugares como Ciudad Iris.
-Aunque bueno, toda leyenda por estos lugares no suele ser más que un engañabobos.\nLas verdaderas leyendas están en lugares como Ciudad Iris.
-\w[signskin]Estudio fotográfico de Ciudad Orquídea.\n¡Hazte una foto de recuerdo!
-\w[signskin]Estudio fotográfico de Ciudad Orquídea.\n¡Hazte una foto de recuerdo!
 \w[menuskin]\C[8]Es una máquina de fotos automática.\n¿Quieres una foto?
 \w[menuskin]\C[8]Es una máquina de fotos automática.\n¿Quieres una foto?
-¡Mi barco, mi barco! Como me gusta mi barco.
-¡Mi barco, mi barco! Como me gusta mi barco.
-¿Ey, necesitas ir a Ciudad Olivo?\nPuedo llevarte en mi querido barco, por un módico precio, claro.
-¿Ey, necesitas ir a Ciudad Olivo?\nPuedo llevarte en mi querido barco, por un módico precio, claro.
-\gPor 1000$ te llevo, ¿qué me dices?
-\gPor 1000$ te llevo, ¿qué me dices?
-\g¡Bien!\nPues sube al barco, que nos vamos.
-\g¡Bien!\nPues sube al barco, que nos vamos.
-Tú te lo pierdes... mira que rechazar ir en mi querido barco...
-Tú te lo pierdes... mira que rechazar ir en mi querido barco...
+\w[signskin]Estudio fotográfico de Ciudad Orquídea.\n¡Hazte una foto de recuerdo!
+\w[signskin]Estudio fotográfico de Ciudad Orquídea.\n¡Hazte una foto de recuerdo!
 Anda, estarás de viaje, supongo.\n¿En tu camino viste un Cloyster por las Islas Remolino?
 Anda, estarás de viaje, supongo.\n¿En tu camino viste un Cloyster por las Islas Remolino?
 Por lo general Cloyster suele ser un Pokémon solitario, pero este se ha puesto especialmente puñetero últimamente.
@@ -62,12 +52,38 @@ Siendo sincero, creo que ese Cloyster es bastante incomprendido en su hábitat.
 Siendo sincero, creo que ese Cloyster es bastante incomprendido en su hábitat.
 Se parece un poco a mí, así que no te hagas ideas erroneas.
 Se parece un poco a mí, así que no te hagas ideas erroneas.
+¡Mi barco, mi barco! Como me gusta mi barco.
+¡Mi barco, mi barco! Como me gusta mi barco.
+¿Ey, necesitas ir a Ciudad Olivo?\nPuedo llevarte en mi querido barco, por un módico precio, claro.
+¿Ey, necesitas ir a Ciudad Olivo?\nPuedo llevarte en mi querido barco, por un módico precio, claro.
+\gPor 1000$ te llevo, ¿qué me dices?
+\gPor 1000$ te llevo, ¿qué me dices?
+\g¡Bien!\nPues sube al barco, que nos vamos.
+\g¡Bien!\nPues sube al barco, que nos vamos.
+Tú te lo pierdes... mira que rechazar ir en mi querido barco...
+Tú te lo pierdes... mira que rechazar ir en mi querido barco...
 \w[signskin]Entrada a la Zona Safari.\n¡La palpitante experiencia de encontrar Pokémon salvajes en su entorno a solo unos kilómetros de aquí!
 \w[signskin]Entrada a la Zona Safari.\n¡La palpitante experiencia de encontrar Pokémon salvajes en su entorno a solo unos kilómetros de aquí!
 Al norte del pueblo hay muchas piedras. Quizás encuentras algo dentro de ellas, ¿sabes?
 Al norte del pueblo hay muchas piedras. Quizás encuentras algo dentro de ellas, ¿sabes?
 \w[signskin]Gimnasio Pokémon de Ciudad Orquídea. \nLíder: Aníbal, sus puños hablan por él.
 \w[signskin]Gimnasio Pokémon de Ciudad Orquídea. \nLíder: Aníbal, sus puños hablan por él.
+Después de esta derrota, mi marido va a hacer un entrenamiento intensivo.
+Después de esta derrota, mi marido va a hacer un entrenamiento intensivo.
+La verdad es que le conviene.\nÚltimamente estaba echando barriga.
+La verdad es que le conviene.\nÚltimamente estaba echando barriga.
+¿Quieres el número de teléfono de mi marido? \nLuchar contra Entrenadores duros es lo único que lo entretiene.
+¿Quieres el número de teléfono de mi marido? \nLuchar contra Entrenadores duros es lo único que lo entretiene.
+Aníbal
+Aníbal
+Oh, ¿de verdad? ¿No quieres enfrentarte a mi marido?
+Oh, ¿de verdad? ¿No quieres enfrentarte a mi marido?
+Los miércoles por la noche se toma un descanso de su entrenamiento bajo la cascada.\nLlámalo entonces.
+Los miércoles por la noche se toma un descanso de su entrenamiento bajo la cascada.\nLlámalo entonces.
+¡Es la Medalla del Gimnasio de Ciudad Orquídea! \n¡Muy bien, toma esta MT!
+¡Es la Medalla del Gimnasio de Ciudad Orquídea! \n¡Muy bien, toma esta MT!
+¿Has cruzado el mar para llegar hasta aquí? \n¡Habrá sido duro, qué valor!
+¿Has cruzado el mar para llegar hasta aquí? \n¡Habrá sido duro, qué valor!
 \tg[Eusine]¡Hola, \PN!\n¿Ese de ahí no era Suicune?\nSolo pude fijarme un poco, pero creí haberlo visto correr por las olas.
 \tg[Eusine]¡Hola, \PN!\n¿Ese de ahí no era Suicune?\nSolo pude fijarme un poco, pero creí haberlo visto correr por las olas.
 \tg[Eusine]Suicune es bello y grandioso. Como ningún otro Pokémon.\nAcariciar su suave pelaje sería un sueño hecho realidad...
@@ -88,22 +104,6 @@ No... ¡He perdido!
 \tg[Eusine]Pero eso da igual, conseguiré que se interese también en mí.
 \tg[Eusine]¡Pronto nos veremos, \PN! ¡Suicune, allá voy!
 \tg[Eusine]¡Pronto nos veremos, \PN! ¡Suicune, allá voy!
-Después de esta derrota, mi marido va a hacer un entrenamiento intensivo.
-Después de esta derrota, mi marido va a hacer un entrenamiento intensivo.
-La verdad es que le conviene.\nÚltimamente estaba echando barriga.
-La verdad es que le conviene.\nÚltimamente estaba echando barriga.
-¿Quieres el número de teléfono de mi marido? \nLuchar contra Entrenadores duros es lo único que lo entretiene.
-¿Quieres el número de teléfono de mi marido? \nLuchar contra Entrenadores duros es lo único que lo entretiene.
-Aníbal
-Aníbal
-Oh, ¿de verdad? ¿No quieres enfrentarte a mi marido?
-Oh, ¿de verdad? ¿No quieres enfrentarte a mi marido?
-Los miércoles por la noche se toma un descanso de su entrenamiento bajo la cascada.\nLlámalo entonces.
-Los miércoles por la noche se toma un descanso de su entrenamiento bajo la cascada.\nLlámalo entonces.
-¡Es la Medalla del Gimnasio de Ciudad Orquídea! \n¡Muy bien, toma esta MT!
-¡Es la Medalla del Gimnasio de Ciudad Orquídea! \n¡Muy bien, toma esta MT!
-¿Has cruzado el mar para llegar hasta aquí? \n¡Habrá sido duro, qué valor!
-¿Has cruzado el mar para llegar hasta aquí? \n¡Habrá sido duro, qué valor!
 \w[signskin]Farmacia de Ciudad Orquídea. \nQuinientos años de experiencia nos avalan.
 \w[signskin]Farmacia de Ciudad Orquídea. \nQuinientos años de experiencia nos avalan.
 Sí

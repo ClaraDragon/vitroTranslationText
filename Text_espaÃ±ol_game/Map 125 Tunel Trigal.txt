@@ -231,26 +231,20 @@ Ninguna
 ¡Ji, ji, ji! ¿Así funcionas?
 ¡Ji, ji, ji! ¡Vaya combate!
 ¡Ji, ji, ji! ¡Vaya combate!
+\tg[Director]Me quedare aquí escondido hasta que las cosas se relajen, no soy entrenador. Cuento contigo para salvar la Torre Radio... ¡Y a todos los Pokémon del mundo!
+\tg[Director]Me quedare aquí escondido hasta que las cosas se relajen, no soy entrenador. Cuento contigo para salvar la Torre Radio... ¡Y a todos los Pokémon del mundo!
 Abandonaron este proyecto antes de terminarlo. Estoy buscando restos.
 Abandonaron este proyecto antes de terminarlo.  Estoy buscando restos.
 ¡Impresionante!
 ¡Impresionante!
 ¿Al Almacén Subterráneo? ¿Para qué quieres ir ahí? Ahí abajo no hay nada.
 ¿Al Almacén Subterráneo? ¿Para qué quieres ir ahí? Ahí abajo no hay nada.
-\tg[Director]Me quedare aquí escondido hasta que las cosas se relajen, no soy entrenador. Cuento contigo para salvar la Torre Radio... ¡Y a todos los Pokémon del mundo!
-\tg[Director]Me quedare aquí escondido hasta que las cosas se relajen, no soy entrenador. Cuento contigo para salvar la Torre Radio... ¡Y a todos los Pokémon del mundo!
 ¡Maldición! ¡No vas a ir más lejos! ¡Soy implacable con mis enemigos y con cualquier joven!
 ¡Maldición! ¡No vas a ir más lejos! ¡Soy implacable con mis enemigos y con cualquier joven!
 ¡Maldición!
 ¡Maldición!
 He perdido... ¡Que Giovanni me perdone!
 He perdido... ¡Que Giovanni me perdone!
-¡Ja, ja, ja! ¿Te lías con tanta llave? ¡Te contaré un secreto si me vences!
-¡Ja, ja, ja! ¿Te lías con tanta llave?  ¡Te contaré un secreto si me vences!
-¡Oooh...! Fallé.
-¡Oooh...! Fallé.
-Bien. ¡Una pista! Cambia el orden al pulsar los botones y cambiará la forma en que se abren y se cierran las puertas.
-Bien. ¡Una pista! Cambia el orden al pulsar los botones y cambiará la forma en que se abren y se cierran las puertas.
 \tg[Director]¿Alguien que no es del Team Rocket? ¡Aleluya!
 \tg[Director]¿Alguien que no es del Team Rocket?  ¡Aleluya!
 \tg[Director]¡Cuidado! Aun está por aquí.
@@ -271,6 +265,12 @@ Bien. ¡Una pista! Cambia el orden al pulsar los botones y cambiará la forma en
 \tg[Director]Te ruego que me ayudes. ¡Quién sabe lo que harían si se apoderaran de la emisora! \n¡Podrían hasta controlar a los Pokémon usando una señal especial!
 \tg[Director]Solo tú puedes ayudarme. Salva la Torre Radio... ¡Y a todos los Pokémon del mundo!
 \tg[Director]Solo tú puedes ayudarme. Salva la Torre Radio... ¡Y a todos los Pokémon del mundo!
+¡Ja, ja, ja! ¿Te lías con tanta llave? ¡Te contaré un secreto si me vences!
+¡Ja, ja, ja! ¿Te lías con tanta llave?  ¡Te contaré un secreto si me vences!
+¡Oooh...! Fallé.
+¡Oooh...! Fallé.
+Bien. ¡Una pista! Cambia el orden al pulsar los botones y cambiará la forma en que se abren y se cierran las puertas.
+Bien. ¡Una pista! Cambia el orden al pulsar los botones y cambiará la forma en que se abren y se cierran las puertas.
 ¡Qué me importa si te has perdido! Apareciste aquí, ¡eres solo una víctima!
 ¡Qué me importa si te has perdido! Apareciste aquí, ¡eres solo una víctima!
 ¡Seguro! Te crees genial, ¿verdad?
@@ -283,6 +283,12 @@ Debes de tener hielo en las venas para enfrentarte al Team Rocket.
 ¿Cómo ha sido?
 ¡Ve adonde quieras! ¡Lárgate! ¡No me importa!
 ¡Ve adonde quieras! ¡Lárgate! ¡No me importa!
+Una puerta se abre y otra se cierra.\n¡Seguro que no consigues llegar!
+Una puerta se abre y otra se cierra.\n¡Seguro que no consigues llegar!
+¡Caramba! ¡Perdí por mi indecisión!
+¡Caramba! ¡Perdí por mi indecisión!
+Tampoco lo sé... En cualquier caso, el último botón que hay que pulsar es el verde... creo.
+Tampoco lo sé... En cualquier caso, el último botón que hay que pulsar es el verde... creo.
 \tg[Komomo]Esperemos que seais capaces de sortear las defensas del Team Rocket...
 \tg[Komomo]Esperemos que seais capaces de sortear las defensas del Team Rocket...
 En menudo embrollo se ha metido ese hombre...
@@ -297,18 +303,6 @@ En menudo embrollo se ha metido ese hombre...
 \tg[Komomo]¡Maravilloso! Os concedo esto por si os es de ayuda.
 \tg[Komomo]Os deseo suerte.
 \tg[Komomo]Os deseo suerte.
-Una puerta se abre y otra se cierra.\n¡Seguro que no consigues llegar!
-Una puerta se abre y otra se cierra.\n¡Seguro que no consigues llegar!
-¡Caramba! ¡Perdí por mi indecisión!
-¡Caramba! ¡Perdí por mi indecisión!
-Tampoco lo sé... En cualquier caso, el último botón que hay que pulsar es el verde... creo.
-Tampoco lo sé... En cualquier caso, el último botón que hay que pulsar es el verde... creo.
-¡Dame todo lo que tengas!
-¡Dame todo lo que tengas!
-¡Piedad!
-¡Piedad!
-¡Robar y vender! ¡La base de todo acto criminal!
-¡Robar y vender! ¡La base de todo acto criminal!
 \tg[Protón]¿¡Tú otra vez!?\n¡Pero quieres dejar de meterte en nuestros asuntos!
 \tg[Protón]¿¡Tú otra vez!?\n¡Pero quieres dejar de meterte en nuestros asuntos!
 \tg[Protón]¿Y ahora vienes aquí para provocarme? \n¡Pues prepárate para conocer la ira de uno de los Ejecutivos del Team Rocket!
@@ -323,3 +317,9 @@ Tampoco lo sé... En cualquier caso, el último botón que hay que pulsar es el 
 \tg[Protón]¡Venciéndome a mí solo has conseguido que la ira del Team Rocket se acreciente!
 \tg[Protón]¿Quieres rescatar al director?\n¡Bah! Como si eso fuese a cambiar algo. Cuando nuestro jefe, Giovanni, vuelva, te arrepentirás de haberte puesto en nuestro camino.
 \tg[Protón]¿Quieres rescatar al director?\n¡Bah!  Como si eso fuese a cambiar algo. Cuando nuestro jefe, Giovanni, vuelva, te arrepentirás de haberte puesto en nuestro camino.
+¡Dame todo lo que tengas!
+¡Dame todo lo que tengas!
+¡Piedad!
+¡Piedad!
+¡Robar y vender! ¡La base de todo acto criminal!
+¡Robar y vender! ¡La base de todo acto criminal!

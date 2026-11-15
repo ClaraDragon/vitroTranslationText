@@ -117,6 +117,8 @@ Lo mejor es utilizar un Pokémon de un tipo que sea eficaz contra el de tu adver
 Lo mejor es utilizar un Pokémon de un tipo que sea eficaz contra el de tu adversario.
 ¡Oh! ¡Muy inteligente eres! ¡Nada más quieres saber!\n¡Experto en Pokémon debes de ser!
 ¡Oh! ¡Muy inteligente eres! ¡Nada más quieres saber!\n¡Experto en Pokémon debes de ser!
+A veces los Pokémon que capturas vienen con objetos equipados. ¡Revisa tu equipo a ver!
+A veces los Pokémon que capturas vienen con objetos equipados. ¡Revisa tu equipo a ver!
 ¡Qué guay! ¡Por fin tengo un Bellsprout!
 ¡Qué guay! ¡Por fin tengo un Bellsprout!
 ¡Hola! Me dedico a coleccionar Pokémon de tipo Planta.\nPor casualidad no tendrás un Bellsprout, ¿no?
@@ -125,18 +127,24 @@ Te lo puedo cambiar por mi Onix, ¿qué te parece?
 Te lo puedo cambiar por mi Onix, ¿qué te parece?
 ¿No quieres cambiarlo? ¡Bah! Menuda pérdida de tiempo.
 ¿No quieres cambiarlo? ¡Bah! Menuda pérdida de tiempo.
-A veces los Pokémon que capturas vienen con objetos equipados. ¡Revisa tu equipo a ver!
-A veces los Pokémon que capturas vienen con objetos equipados. ¡Revisa tu equipo a ver!
-\w[menuskin]\C[8] Está llena de libros informativos sobre los pokémon.
-\w[menuskin]\C[8] Está llena de libros informativos sobre los pokémon.
+Temblores
+Temblores
+Nero
+Nero
 Puedes ponerle motes a tus Pokémon para que te tomen más cariño.
 Puedes ponerle motes a tus Pokémon para que te tomen más cariño.
 ¡Yo a mi Pidgey le llamé Fresita!
 ¡Yo a mi Pidgey le llamé Fresita!
+\w[menuskin]\C[8] Está llena de libros informativos sobre los pokémon.
+\w[menuskin]\C[8] Está llena de libros informativos sobre los pokémon.
 ¡Je, je! Mi compañero me ha intercambiado sus Pokémon más fuertes a cambio de unos débiles que pesqué aquí al lado.
 ¡Je, je! Mi compañero me ha intercambiado sus Pokémon más fuertes a cambio de unos débiles que pesqué aquí al lado.
 ¡Los negocios son negocios, chavalote!
 ¡Los negocios son negocios, chavalote!
+Esta chica es tan rara, ¡usa nombres de comidas para sus Pokémon!
+Esta chica es tan rara, ¡usa nombres de comidas para sus Pokémon!
+Bueno, mientras no se los coma...
+Bueno, mientras no se los coma...
 \w[menuskin]\C[8] La pizarra tiene escrito el tema del día de hoy:
 \w[menuskin]\C[8] La pizarra tiene escrito el tema del día de hoy:
 \w[menuskin]\C[8] Compatibilidad entre... ¿Qué?
@@ -145,14 +153,10 @@ Puedes ponerle motes a tus Pokémon para que te tomen más cariño.
 \w[menuskin]\C[8] ¿Qué Vaporeon puede hacer qué?
 \w[menuskin]\C[8]... será mejor dejar la clase.
 \w[menuskin]\C[8]... será mejor dejar la clase.
-Esta chica es tan rara, ¡usa nombres de comidas para sus Pokémon!
-Esta chica es tan rara, ¡usa nombres de comidas para sus Pokémon!
-Bueno, mientras no se los coma...
-Bueno, mientras no se los coma...
-\tg[Fresita]¡Piiidgey!
-\tg[Fresita]¡Piiidgey!
 Estoy tomando apuntes de lo que dice el profesor.\nVaya peñazo...
 Estoy tomando apuntes de lo que dice el profesor.\nVaya peñazo...
+\tg[Fresita]¡Piiidgey!
+\tg[Fresita]¡Piiidgey!
 Los Pokémon intercambiados crecen mucho más rápido, pero no confían en ti si eres un entrenador novato.
 Los Pokémon intercambiados crecen mucho más rápido, pero no confían en ti si eres un entrenador novato.
 Vas a necesitar medallas o algo de amistad para que empiecen a tener confianza en ti.
@@ -161,14 +165,14 @@ Un Pokémon equipado con una Baya puede usarla en combate para recuperarse.
 Un Pokémon equipado con una Baya puede usarla en combate para recuperarse.
 Hay algunos que son especialmente glotones y se las comen antes de tiempo, y otros que hasta las pueden comer varias veces.
 Hay algunos que son especialmente glotones y se las comen antes de tiempo, y otros que hasta las pueden comer varias veces.
-¿Te apasionan los combates Pokémon? Espero que sí, joven.
-¿Te apasionan los combates Pokémon? Espero que sí, joven.
-¡Ejem! Pues bien. Yo, el Tutor de movimientos de Ciudad Malva, ¡voy a serte de gran ayuda!
-¡Ejem! Pues bien. Yo, el Tutor de movimientos de Ciudad Malva, ¡voy a serte de gran ayuda!
 \w[menuskin]\C[8]Es una nevera.
 \w[menuskin]\C[8]Es una nevera.
 \w[menuskin]\C[8]¡Su interior está tan frío como el saco de un Delibird!
 \w[menuskin]\C[8]¡Su interior está tan frío como el saco de un Delibird!
+¿Te apasionan los combates Pokémon? Espero que sí, joven.
+¿Te apasionan los combates Pokémon? Espero que sí, joven.
+¡Ejem! Pues bien. Yo, el Tutor de movimientos de Ciudad Malva, ¡voy a serte de gran ayuda!
+¡Ejem! Pues bien. Yo, el Tutor de movimientos de Ciudad Malva, ¡voy a serte de gran ayuda!
 Es el cuaderno de este niño...\nCaptura Pokémon usando Poké Balls. Tu equipo puede tener hasta seis.\n¿Sigues leyendo?
 Es el cuaderno de este niño...\nCaptura Pokémon usando Poké Balls. Tu equipo puede tener hasta seis.\n¿Sigues leyendo?
 Antes de lanzar la Poké Ball, debes debilitarlo.\nAtrapar un Pokémon quemado o envenenado es mucho más fácil.\n¿Sigues leyendo?

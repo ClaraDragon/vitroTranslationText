@@ -393,6 +393,20 @@ Bah, seguro que cuando sacas a tu Pokémon a luchar, acaba debilitado, ¿a que s
 ¡E-eres un monstruo! ¿¡Cómo puedes tratar tan mal a este pobre Pokémon!?
 ¡Voy a maldecirte! ¡Disfruta tu maldición, idiota!
 ¡Voy a maldecirte! ¡Disfruta tu maldición, idiota!
+\tg[Bill]¡Hola, \PN! Haznos un favor y acepta este Eevee.
+\tg[Bill]¡Hola, \PN! Haznos un favor y acepta este Eevee.
+\tg[Bill]Estaba ayudando a alguien a ajustar su PC y me lo regalo luego sin venir a cuento.
+\tg[Bill]Estaba ayudando a alguien a ajustar su PC y me lo regalo luego sin venir a cuento.
+\tg[Bill]Alguien tiene que cuidarlo y a mí no me gusta salir.\n¿Puedo confiar en ti para jugar con él, \PN?
+\tg[Bill]Alguien tiene que cuidarlo y a mí no me gusta salir.\n¿Puedo confiar en ti para jugar con él, \PN?
+\tg[Bill]¡Sabía que aceptarías! ¡Vamos! ¡Tú sí que vales!\nBueno, cuento contigo. ¡Cuídalo bien!
+\tg[Bill]¡Sabía que aceptarías! ¡Vamos! ¡Tú sí que vales!\nBueno, cuento contigo. ¡Cuídalo bien!
+\tg[Bill]No, espera. No puedes llevar más Pokémon.
+\tg[Bill]No, espera. No puedes llevar más Pokémon.
+\tg[Bill]Vaya... ¿Y qué hago yo ahora?
+\tg[Bill]Vaya... ¿Y qué hago yo ahora?
+\tg[Bill]Hace un tiempo hice un experimento de teletransporte... No salio muy alla la primera vez.
+\tg[Bill]Hace un tiempo hice un experimento de teletransporte... No salio muy alla la primera vez.
 ¿Quieres Abono? Te lo recomiendo.
 ¿Quieres Abono? Te lo recomiendo.
 Si se lo echas a las Bayas, crecerán<<n>>mucho más rápido.
@@ -405,20 +419,6 @@ Entonces no tengo de qué preocuparme. Toma, te presto esta Regadera...\nBueno, 
 ¡Ah...! ¡Qué mal!\nYo soy florista y tengo regaderas, pero es bastante arriesgado y no puedo encargarle esto a cualquiera.
 Ya sé...\nSi vences a la Líder del Gimnasio de Ciudad Trigal, sabré que puedo dejarlo en tus manos.
 Ya sé...\nSi vences a la Líder del Gimnasio de Ciudad Trigal, sabré que puedo dejarlo en tus manos.
-\tg[Bill]¡Hola, \PN! Haznos un favor y acepta este Eevee.
-\tg[Bill]¡Hola, \PN! Haznos un favor y acepta este Eevee.
-\tg[Bill]Estaba ayudando a alguien a ajustar su PC y me lo regalo luego sin venir a cuento.
-\tg[Bill]Estaba ayudando a alguien a ajustar su PC y me lo regalo luego sin venir a cuento.
-\tg[Bill]Alguien tiene que cuidarlo y a mí no me gusta salir.\n¿Puedo confiar en ti para jugar con él, \PN?
-\tg[Bill]Alguien tiene que cuidarlo y a mí no me gusta salir.\n¿Puedo confiar en ti para jugar con él, \PN?
-\tg[Bill]¡Sabía que aceptarías! ¡Vamos! ¡Tú sí que vales!\nBueno, cuento contigo. ¡Cuídalo bien!
-\tg[Bill]¡Sabía que aceptarías! ¡Vamos! ¡Tú sí que vales!\nBueno, cuento contigo. ¡Cuídalo bien!
-\tg[Bill]No, espera. No puedes llevar más Pokémon.
-\tg[Bill]No, espera. No puedes llevar más Pokémon.
-\tg[Bill]Vaya... ¿Y qué hago yo ahora?
-\tg[Bill]Vaya... ¿Y qué hago yo ahora?
-\tg[Bill]Hace un tiempo hice un experimento de teletransporte... No salio muy alla la primera vez.
-\tg[Bill]Hace un tiempo hice un experimento de teletransporte... No salio muy alla la primera vez.
 Mis Pokémon siempre se debilitan y quedan hechos un desastre... ¡Seguro que por eso su amistad es tan baja!
 Mis Pokémon siempre se debilitan y quedan hechos un desastre... ¡Seguro que por eso su amistad es tan baja!
 Lalala, lalalala.\n¡Agua en abundancia!
@@ -451,14 +451,18 @@ Bill
 Bill
 Pensaba darte su número, pero si no lo quieres...
 Pensaba darte su número, pero si no lo quieres...
-¡A Flabébé le encanta venir aquí a oler las flores!
-¡A Flabébé le encanta venir aquí a oler las flores!
-Me gusta acompañarla, pero si paso demasiado tiempo aquí dentro acabo estornudando sin parar \..\..\.. ¡ACHÍS!
-Me gusta acompañarla, pero si paso demasiado tiempo aquí dentro acabo estornudando sin parar \..\..\.. ¡ACHÍS!
 Recuerda recuperar los PPs de tus Pokémon. Si no, no podrán atacar en combate.
 Recuerda recuperar los PPs de tus Pokémon. Si no, no podrán atacar en combate.
 Fuera de combate podrán usarlos, claro.
 Fuera de combate podrán usarlos, claro.
+¡A Flabébé le encanta venir aquí a oler las flores!
+¡A Flabébé le encanta venir aquí a oler las flores!
+Me gusta acompañarla, pero si paso demasiado tiempo aquí dentro acabo estornudando sin parar \..\..\.. ¡ACHÍS!
+Me gusta acompañarla, pero si paso demasiado tiempo aquí dentro acabo estornudando sin parar \..\..\.. ¡ACHÍS!
+Se nota que esto antes era una tienda de bicis. \nSi te fijas, aún puedes ver algunas partes colgadas en la pared.
+Se nota que esto antes era una tienda de bicis. \nSi te fijas, aún puedes ver algunas partes colgadas en la pared.
+¿Será que las usarán para reparar los patinetes que se estropeen?
+¿Será que las usarán para reparar los patinetes que se estropeen?
 \tg[Pitonisa Isa]¡Oh, joven!\nSeguro que tienes dudas sobre tu triste vida.
 \tg[Pitonisa Isa]¡Oh, joven!\nSeguro que tienes dudas sobre tu triste vida.
 \tg[Pitonisa Isa]Pues yo, la Pitonisa Isa, puedo darte predicciones precisas de tu futuro.
@@ -471,18 +475,14 @@ Fuera de combate podrán usarlos, claro.
 \tg[Pitonisa Isa]No tienes dinero suficiente.\n¡Vaya modales!
 \tg[Pitonisa Isa]¡Vaya modales! ¡En mis tiempos decirle que no a una señorita como yo era para encerrarte!
 \tg[Pitonisa Isa]¡Vaya modales! ¡En mis tiempos decirle que no a una señorita como yo era para encerrarte!
-Se nota que esto antes era una tienda de bicis. \nSi te fijas, aún puedes ver algunas partes colgadas en la pared.
-Se nota que esto antes era una tienda de bicis. \nSi te fijas, aún puedes ver algunas partes colgadas en la pared.
-¿Será que las usarán para reparar los patinetes que se estropeen?
-¿Será que las usarán para reparar los patinetes que se estropeen?
-¡Flafla!\wt[10]
-¡Flafla!\wt[10]
 ¡Prueba a ver si a alguno de tus Pokémon le gusta!
 ¡Prueba a ver si a alguno de tus Pokémon le gusta!
 ¡A mi Pokémon le encanta el objeto Lodo Negro! Pero a mis otros Pokémon... Les sienta bastante mal.
 ¡A mi Pokémon le encanta el objeto Lodo Negro!  Pero a mis otros Pokémon... Les sienta bastante mal.
 Si quieres uno te lo puedo dar. ¡Seguro que a alguno de tus Pokémon le encanta!
 Si quieres uno te lo puedo dar. ¡Seguro que a alguno de tus Pokémon le encanta!
+¡Flafla!\wt[10]
+¡Flafla!\wt[10]
 Sí
 Sí
 No

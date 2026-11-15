@@ -12,10 +12,6 @@ Luché con fuerza, pero estoy débil.
 Luché con fuerza, pero estoy débil.
 La columna flexible protege la torre hasta de los terremotos.
 La columna flexible protege la torre hasta de los terremotos.
-Dicen que esta torre antes era un Bellsprout de 30 metros de altura.\nParece que su tallo se convirtió en el pilar central de la torre.
-Dicen que esta torre antes era un Bellsprout de 30 metros de altura.\nParece que su tallo se convirtió en el pilar central de la torre.
-¡Vaya larguirucho!
-¡Vaya larguirucho!
 \tg[Anciano]¡Anda, encantado de verte por aquí!
 \tg[Anciano]¡Anda, encantado de verte por aquí!
 \tg[Anciano]La Torre Bellsprout es un lugar de entrenamiento para que personas y Pokémon puedan construir juntos un futuro mejor.
@@ -38,6 +34,10 @@ Dicen que esta torre antes era un Bellsprout de 30 metros de altura.\nParece que
 \tg[Anciano]Destello ilumina hasta el lugar más oscuro. Cuevas, grutas... ¡Todo!
 \tg[Anciano]No todos los Pokémon lo aprenden, pero podrías enseñárselo a un Bellsprout, por ejemplo.
 \tg[Anciano]No todos los Pokémon lo aprenden, pero podrías enseñárselo a un Bellsprout, por ejemplo.
+Dicen que esta torre antes era un Bellsprout de 30 metros de altura.\nParece que su tallo se convirtió en el pilar central de la torre.
+Dicen que esta torre antes era un Bellsprout de 30 metros de altura.\nParece que su tallo se convirtió en el pilar central de la torre.
+¡Vaya larguirucho!
+¡Vaya larguirucho!
 Montamos guardia en esta torre. Así es como expresamos nuestra gratitud a todos los Pokémon.
 Montamos guardia en esta torre. Así es como expresamos nuestra gratitud a todos los Pokémon.
 ¡Gr-gracias!
@@ -52,8 +52,6 @@ Muévete como las hojas del viento...
 ¡Oh, estoy débil!
 Quería imitar los pausados movimientos de Bellsprout para pelear... Pero no me entrené lo suficiente.
 Quería imitar los pausados movimientos de Bellsprout para pelear... Pero no me entrené lo suficiente.
-Solo los que lleguen arriba obtendrán un movimiento fuera de lo común.
-Solo los que lleguen arriba obtendrán un movimiento fuera de lo común.
 \tg[Anciano]Eres muy hábil entrenando Pokémon, ¿sabes?
 \tg[Anciano]Eres muy hábil entrenando Pokémon, ¿sabes?
 \tg[Anciano]Así que como te prometí, aquí tienes tu MT.\nPero déjame decirte una cosa. Deberías tratar mejor a tus Pokémon.
@@ -74,6 +72,8 @@ Solo los que lleguen arriba obtendrán un movimiento fuera de lo común.
 \tg[\v[12]]No importa. Hasta nunca.
 \w[menuskin]\C[8]¡\v[12] usó Cuerda Huida!
 \w[menuskin]\C[8]¡\v[12] usó Cuerda Huida!
+Solo los que lleguen arriba obtendrán un movimiento fuera de lo común.
+Solo los que lleguen arriba obtendrán un movimiento fuera de lo común.
 ¡Me entreno para saberlo todo sobre los Pokémon! ¡Kiahhh!
 ¡Me entreno para saberlo todo sobre los Pokémon!  ¡Kiahhh!
 Para ser un bonzo, no me llevaría ni el<<n>>bronce.

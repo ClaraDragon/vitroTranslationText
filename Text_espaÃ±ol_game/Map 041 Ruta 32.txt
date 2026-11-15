@@ -18,6 +18,8 @@ Nunca te había visto antes por aquí. ¿Quién te crees? ¿Eh?
 Nunca te había visto antes por aquí. ¿Quién te crees? ¿Eh?
 ¡Eres fuerte!
 ¡Eres fuerte!
+¡Plufff!\wt[20]
+¡Plufff!\wt[20]
 Sí. ¡No me digas! ¿Y sabes qué...?
 Sí. ¡No me digas! ¿Y sabes qué...?
 ¿Cómo? ¿Luchar? ¡Pero si estoy al teléfono! Venga, vale. ¡Pero que sea rápido!
@@ -34,28 +36,22 @@ Nos podríamos contar un montón de cosas por teléfono...
 ¡Vaya! ¡He perdido justo cuando estaba <<n>>empezando a animarme!
 ¡Cuando quiera volver a luchar, te llámare!
 ¡Cuando quiera volver a luchar, te llámare!
-¡Plufff!\wt[20]
-¡Plufff!\wt[20]
+\w[signskin4]\C[8]Ruta 32.\nAl norte, ciudad Malva. \nAl sureste, Ruta 49.\nAl suroeste, Ruta 32.
+\w[signskin4]\C[8]Ruta 32.\nAl norte, ciudad Malva. \nAl sureste, Ruta 49.\nAl suroeste, Ruta 32.
 ¡He encontrado Pokémon muy buenos en la hierba alta! Este equipo me va a llevar a la Liga Pokémon, ¿me oyes?
 ¡He encontrado Pokémon muy buenos en la hierba alta! Este equipo me va a llevar a la Liga Pokémon, ¿me oyes?
 ¡Maldición! Creía que podía ganar.
 ¡Maldición! Creía que podía ganar.
 Pues me da a mí que a la Liga Pokémon no voy, eh...
 Pues me da a mí que a la Liga Pokémon no voy, eh...
-\w[signskin4]\C[8]Ruta 32.\nAl norte, ciudad Malva. \nAl sureste, Ruta 49.\nAl suroeste, Ruta 32.
-\w[signskin4]\C[8]Ruta 32.\nAl norte, ciudad Malva. \nAl sureste, Ruta 49.\nAl suroeste, Ruta 32.
-\tg[Vicki]¡Yuju! ¡Es viernes! Soy Vicki, por viernes. ¡Mucho gusto!\n¡Toma una Flecha Venenosa!
-\tg[Vicki]¡Yuju! ¡Es viernes! Soy Vicki, por viernes. ¡Mucho gusto!\n¡Toma una Flecha Venenosa!
-\tg[Vicki]Dásela a un Pokémon de tipo Veneno. \n¡Oh! ¡Es terrible! ¡Te sorprenderá ver cómo mejora los movimientos de tipo Veneno!
-\tg[Vicki]Dásela a un Pokémon de tipo Veneno. \n¡Oh! ¡Es terrible! ¡Te sorprenderá ver cómo mejora los movimientos de tipo Veneno!
-\tg[Vicki]Ah, ¡eres tú! ¡Nos has encontrado a los siete!\nEntonces, ya somos todos amigos, ¿no?\nY, en prueba de esta amistad, ¡te voy a dar la Cinta Relax!
-\tg[Vicki]Ah, ¡eres tú! ¡Nos has encontrado a los siete!\nEntonces, ya somos todos amigos, ¿no?\nY, en prueba de esta amistad, ¡te voy a dar la Cinta Relax!
-\tg[Vicki]Yo creo que la Cinta Relax le quedará a tu Pokémon divinamente.
-\tg[Vicki]Yo creo que la Cinta Relax le quedará a tu Pokémon divinamente.
-\tg[Vicki]Solo doy una Cinta a la semana.\nSi quieres más, tendrás que venir la semana que viene.
-\tg[Vicki]Solo doy una Cinta a la semana.\nSi quieres más, tendrás que venir la semana que viene.
-\tg[Vicki]¡Ey! ¿Qué día prefieres? A mí me gusta el viernes. Sin duda.\n¿No crees que es genial?
-\tg[Vicki]¡Ey! ¿Qué día prefieres? A mí me gusta el viernes. Sin duda.\n¿No crees que es genial?
+¿Te gustaría tener esta sabrosa y nutritiva Cola Slowpoke?\n¡Solo te costará 1 000 000 $! ¡Te gustará!
+¿Te gustaría tener esta sabrosa y nutritiva Cola Slowpoke?\n¡Solo te costará 1 000 000 $!  ¡Te gustará!
+Un placer hacer negocios contigo, joven.
+Un placer hacer negocios contigo, joven.
+¡Vaya! Pensaba que los niños de hoy en día estaban forrados...
+¡Vaya! Pensaba que los niños de hoy en día estaban forrados...
+¿No la quieres? Pues pírate.
+¿No la quieres? Pues pírate.
 Soy muy bueno con la caña...¡Pero soy mejor aún mejor con los Pokémon!
 Soy muy bueno con la caña...¡Pero soy mejor aún mejor con los Pokémon!
 Intenté acelerar las cosas...
@@ -68,14 +64,20 @@ Intenté acelerar<<n>>las cosas...
 Intenté acelerar <<n>>las cosas...
 Cuando quiera volver a luchar, te llámare! \nCuando se repite un combate, hay que hacerlo en el terreno del adversario.
 Cuando quiera volver a luchar, te llámare! \nCuando se repite un combate, hay que hacerlo en el terreno del adversario.
-¿Te gustaría tener esta sabrosa y nutritiva Cola Slowpoke?\n¡Solo te costará 1 000 000 $! ¡Te gustará!
-¿Te gustaría tener esta sabrosa y nutritiva Cola Slowpoke?\n¡Solo te costará 1 000 000 $!  ¡Te gustará!
-Un placer hacer negocios contigo, joven.
-Un placer hacer negocios contigo, joven.
-¡Vaya! Pensaba que los niños de hoy en día estaban forrados...
-¡Vaya! Pensaba que los niños de hoy en día estaban forrados...
-¿No la quieres? Pues pírate.
-¿No la quieres? Pues pírate.
+\tg[Vicki]¡Yuju! ¡Es viernes! Soy Vicki, por viernes. ¡Mucho gusto!\n¡Toma una Flecha Venenosa!
+\tg[Vicki]¡Yuju! ¡Es viernes! Soy Vicki, por viernes. ¡Mucho gusto!\n¡Toma una Flecha Venenosa!
+\tg[Vicki]Dásela a un Pokémon de tipo Veneno. \n¡Oh! ¡Es terrible! ¡Te sorprenderá ver cómo mejora los movimientos de tipo Veneno!
+\tg[Vicki]Dásela a un Pokémon de tipo Veneno. \n¡Oh! ¡Es terrible! ¡Te sorprenderá ver cómo mejora los movimientos de tipo Veneno!
+\tg[Vicki]Ah, ¡eres tú! ¡Nos has encontrado a los siete!\nEntonces, ya somos todos amigos, ¿no?\nY, en prueba de esta amistad, ¡te voy a dar la Cinta Relax!
+\tg[Vicki]Ah, ¡eres tú! ¡Nos has encontrado a los siete!\nEntonces, ya somos todos amigos, ¿no?\nY, en prueba de esta amistad, ¡te voy a dar la Cinta Relax!
+\tg[Vicki]Yo creo que la Cinta Relax le quedará a tu Pokémon divinamente.
+\tg[Vicki]Yo creo que la Cinta Relax le quedará a tu Pokémon divinamente.
+\tg[Vicki]Solo doy una Cinta a la semana.\nSi quieres más, tendrás que venir la semana que viene.
+\tg[Vicki]Solo doy una Cinta a la semana.\nSi quieres más, tendrás que venir la semana que viene.
+\tg[Vicki]¡Ey! ¿Qué día prefieres? A mí me gusta el viernes. Sin duda.\n¿No crees que es genial?
+\tg[Vicki]¡Ey! ¿Qué día prefieres? A mí me gusta el viernes. Sin duda.\n¿No crees que es genial?
+\w[signskin4]\C[8]Entrada de la Cueva Unión.
+\w[signskin4]\C[8]Entrada de la Cueva Unión.
 Esa Medalla... ¡Es de Ciudad Malva! ¿Ganaste a Pegaso?
 Esa Medalla... ¡Es de Ciudad Malva! ¿Ganaste a Pegaso?
 Los Pokémon voladores son tan majestuosos...
@@ -84,8 +86,6 @@ Conozco mis debilidades.
 Conozco mis debilidades.
 Debería volver a entrenarme en el Gimnasio de Ciudad Malva. Debería...
 Debería volver a entrenarme en el Gimnasio de Ciudad Malva. Debería...
-\w[signskin4]\C[8]Entrada de la Cueva Unión.
-\w[signskin4]\C[8]Entrada de la Cueva Unión.
 Se me ha escapado un pez por tu culpa. ¡A pagar!
 Se me ha escapado un pez por tu culpa. ¡A pagar!
 Paciencia... El fundamento de la pesca y de los Pokémon es el mismo.\n¡Y yo no la tengo! ¡Argh! ¿¡Por qué elegí ser de la clase "Pescador"!?

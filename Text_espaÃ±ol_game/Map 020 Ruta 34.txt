@@ -1,15 +1,5 @@
 ﻿# Maps grouped under: Ruta 34 (Highest ID: 20)
 [Map20]
-\tg[F.Otto]¡Hola! ¡Qué sorpresa! Soy el tío F. Otto, retratista.\n¡Tu cara es muy fotogénica!
-\tg[F.Otto]¡Hola! ¡Qué sorpresa! Soy el tío F.  Otto, retratista.\n¡Tu cara es muy fotogénica!
-\tg[F.Otto]¿Quieres una foto de recuerdo?
-\tg[F.Otto]¿Quieres una foto de recuerdo?
-\tg[F.Otto]¡Estupendo! ¡Prepárate para la foto! \nMira hacia el Spearow...
-\tg[F.Otto]¡Estupendo! ¡Prepárate para la foto! \nMira hacia el Spearow...
-\tg[F.Otto]¡Eso es! ¡Fantástico! ¡Ha quedado una foto de lujo!\nPuedes verla en la Carpeta <b>Album</b> cuando quieras.
-\tg[F.Otto]¡Eso es! ¡Fantástico! ¡Ha quedado una foto de lujo!\nPuedes verla en la Carpeta <b>Album</b> cuando quieras.
-\tg[F.Otto]¡Vaya, vaya! ¡No hay por qué tener vergüenza!
-\tg[F.Otto]¡Vaya, vaya! ¡No hay por qué tener vergüenza!
 Este descampado es un lugar perfecto para entrenar, ¡probémoslo!
 Este descampado es un lugar perfecto para entrenar, ¡probémoslo!
 ¿He fallado en mi entrenamiento?
@@ -22,14 +12,18 @@ Quizás debería llevar un Pokémon a la Guardería, o quizás debería usar obj
 ¡Guay! ¡Vas a ver el nivel que tengo entrenando Pokémon!
 ¡Eres demasiado fuerte para practicar conmigo! ¡No vale!
 ¡Eres demasiado fuerte para practicar conmigo!  ¡No vale!
+\tg[F.Otto]¡Hola! ¡Qué sorpresa! Soy el tío F. Otto, retratista.\n¡Tu cara es muy fotogénica!
+\tg[F.Otto]¡Hola! ¡Qué sorpresa! Soy el tío F.  Otto, retratista.\n¡Tu cara es muy fotogénica!
+\tg[F.Otto]¿Quieres una foto de recuerdo?
+\tg[F.Otto]¿Quieres una foto de recuerdo?
+\tg[F.Otto]¡Estupendo! ¡Prepárate para la foto! \nMira hacia el Spearow...
+\tg[F.Otto]¡Estupendo! ¡Prepárate para la foto! \nMira hacia el Spearow...
+\tg[F.Otto]¡Eso es! ¡Fantástico! ¡Ha quedado una foto de lujo!\nPuedes verla en la Carpeta <b>Album</b> cuando quieras.
+\tg[F.Otto]¡Eso es! ¡Fantástico! ¡Ha quedado una foto de lujo!\nPuedes verla en la Carpeta <b>Album</b> cuando quieras.
+\tg[F.Otto]¡Vaya, vaya! ¡No hay por qué tener vergüenza!
+\tg[F.Otto]¡Vaya, vaya! ¡No hay por qué tener vergüenza!
 \w[signskin3]\C[8]Pista para Entrenadores:\nEn la Torre Radio de Ciudad Trigal, al norte de aquí, están de promoción.\nPuedes participar en un concurso de preguntas para ganar una Tarjeta Radio.
 \w[signskin3]\C[8]Pista para Entrenadores:\nEn la Torre Radio de Ciudad Trigal, al norte de aquí, están de promoción.\nPuedes participar en un concurso de preguntas para ganar una Tarjeta Radio.
-¡Eh, tú! ¿Qué se te ha perdido por aquí?
-¡Eh, tú! ¿Qué se te ha perdido por aquí?
-¡Lo siento mucho, Sam!
-¡Lo siento mucho, Sam!
-¡No bajes la guardia! ¡Mi hermana es fuerte!
-¡No bajes la guardia! ¡Mi hermana es fuerte!
 Soy el mejor de mi clase en lo referente a Pokémon, ¡te lo demostraré!
 Soy el mejor de mi clase en lo referente a Pokémon, ¡te lo demostraré!
 ¡No! Hay mejores Entrenadores...
@@ -48,6 +42,14 @@ Toma. Con esto podrás ser aún mejor.
 Toma. Con esto podrás ser aún mejor. 
 Dime, ¿me das tu<<n>>número de telefono?
 Dime, ¿me das tu <<n>>número de telefono?
+¡Eh, tú! ¿Qué se te ha perdido por aquí?
+¡Eh, tú! ¿Qué se te ha perdido por aquí?
+¡Lo siento mucho, Sam!
+¡Lo siento mucho, Sam!
+¡No bajes la guardia! ¡Mi hermana es fuerte!
+¡No bajes la guardia! ¡Mi hermana es fuerte!
+\w[signskin4]\C[8]Ruta 34.\nAl norte, Ciudad Trigal.\nAl sur, el Encinar.
+\w[signskin4]\C[8]Ruta 34.\nAl norte, Ciudad Trigal.\nAl sur, el Encinar.
 ¡Ah, eres tú!
 ¡Ah, eres tú!
 ¿Sabes qué? Tu Pokémon tenía un Huevo.\n¿Te gustaría quedártelo?
@@ -88,22 +90,26 @@ Los dos se llevan bastante bien.
 Los dos se llevan bastante bien.
 Los dos se llevan estupendamente.
 Los dos se llevan estupendamente.
-\w[signskin4]\C[8]Ruta 34.\nAl norte, Ciudad Trigal.\nAl sur, el Encinar.
-\w[signskin4]\C[8]Ruta 34.\nAl norte, Ciudad Trigal.\nAl sur, el Encinar.
-¡Espera un momento! ¿Quién eres tú?
-¡Espera un momento! ¿Quién eres tú?
-¡Oooh! ¡Demasiado fuerte!
-¡Oooh! ¡Demasiado fuerte!
-¡Mi hermana me vengará!
-¡Mi hermana me vengará!
 ¡Aquí es donde me entreno!
 ¡Aquí es donde me entreno!
 ¡Guau!
 ¡Guau!
 ¡No puedo abandonar el entrenamiento!\n¡Necesito seguir esforzándome para convertirme en Líder de Gimnasio!
 ¡No puedo abandonar el entrenamiento!\n¡Necesito seguir esforzándome para convertirme en Líder de Gimnasio!
+¡Espera un momento! ¿Quién eres tú?
+¡Espera un momento! ¿Quién eres tú?
+¡Oooh! ¡Demasiado fuerte!
+¡Oooh! ¡Demasiado fuerte!
+¡Mi hermana me vengará!
+¡Mi hermana me vengará!
 \w[signskin]Guardería Pokémon.\n¡Déjanos criar tu Pokémon por ti!
 \w[signskin]Guardería Pokémon.\n¡Déjanos criar tu Pokémon por ti!
+Acabo de recoger mi Pokémon de la Guardería. Es un pedacito de pan... ¿¡A que sí!?
+Acabo de recoger mi Pokémon de la Guardería. Es un pedacito de pan... ¿¡A que sí!?
+¿Por qué acaba así?
+¿Por qué acaba así?
+N-no vuelvas a combatir conmigo... ¡Nadie le hace daño a mi bebé!
+N-no vuelvas a combatir conmigo... ¡Nadie le hace daño a mi bebé!
 ¡¿Y a ti quién te ha invitado?!
 ¡¿Y a ti quién te ha invitado?!
 ¡He perdido! ¡Increíble!
@@ -112,12 +118,6 @@ Eres muy fuerte. No pude hacer nada.\nToma. Te lo mereces.
 Eres muy fuerte. No pude hacer nada.\nToma. Te lo mereces.
 Eres muy fuerte, no pude hacer nada. Sentimos haberte atacado pensamos que aquí nadie nos encontraría.\n¡Nos has sorprendido!
 Eres muy fuerte, no pude hacer nada. Sentimos haberte atacado pensamos que aquí nadie nos encontraría.\n¡Nos has sorprendido!
-Acabo de recoger mi Pokémon de la Guardería. Es un pedacito de pan... ¿¡A que sí!?
-Acabo de recoger mi Pokémon de la Guardería. Es un pedacito de pan... ¿¡A que sí!?
-¿Por qué acaba así?
-¿Por qué acaba así?
-N-no vuelvas a combatir conmigo... ¡Nadie le hace daño a mi bebé!
-N-no vuelvas a combatir conmigo... ¡Nadie le hace daño a mi bebé!
 \tg[Eusine]¡Eh, \PN! ¿Tú también lo has visto?
 \tg[Eusine]¡Eh, \PN! ¿Tú también lo has visto?
 \tg[Eusine]¡Era Suicune! ¡Ha pasado como una exhalación junto al agua!\nSu forma de correr... pura gracia.
@@ -150,8 +150,6 @@ Con Pokémon fuertes a mi lado, <<n>>no le tengo miedo ni a la oscuridad <<n>>no
 ¡Has vuelto! ¡Vamos a practicar de nuevo!
 ¡Te llamaré si surge algo!
 ¡Te llamaré si surge algo!
-¡Alak Zam Zam!\wt[20]
-¡Alak Zam Zam!\wt[20]
 ¡Qué bien que hayas vuelto! El Pokémon que me diste está muy bien.\nY tú también tienes buen aspecto.
 ¡Qué bien que hayas vuelto! El Pokémon que me diste está muy bien.\nY tú también tienes buen aspecto.
 \tg[\v[14]]¡Ah, \PN!
@@ -164,6 +162,8 @@ Con Pokémon fuertes a mi lado, <<n>>no le tengo miedo ni a la oscuridad <<n>>no
 \tg[\v[14]]Se le da muy bien criarlos, pero seguro que no tanto como a ti.
 \tg[\v[14]]¡Ven conmigo, \PN!
 \tg[\v[14]]¡Ven conmigo, \PN!
+¡Alak Zam Zam!\wt[20]
+¡Alak Zam Zam!\wt[20]
 Sí
 Sí
 No

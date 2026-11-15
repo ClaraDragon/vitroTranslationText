@@ -24,14 +24,14 @@ Sati y Shi
 \w[signskin3]\C[8]Pistas para Entrenadores: \nEl movimiento Excavar permite llegar a la entrada de un lugar en un instante.
 \w[signskin3]\C[8]Es muy práctico enseñarle ese movimiento a un Pokémon cuando vas a explorar una cueva.
 \w[signskin3]\C[8]Es muy práctico enseñarle ese movimiento a un Pokémon cuando vas a explorar una cueva.
+\w[signskin4]\C[8]Ruta 37.\nAl norte, Ciudad Iris. \nAl sur, Ruta 36.
+\w[signskin4]\C[8]Ruta 37.\nAl norte, Ciudad Iris. \nAl sur, Ruta 36.
 Los Pokémon dormidos no pueden hacer nada. ¡Así que toma siesta!
 Los Pokémon dormidos no pueden hacer nada. ¡Así que toma siesta!
 Pues parece que no he acertado...
 Pues parece que no he acertado...
 Dormir o paralizar los Pokémon son buenas técnicas de lucha.
 Dormir o paralizar los Pokémon son buenas técnicas de lucha.
-\w[signskin4]\C[8]Ruta 37.\nAl norte, Ciudad Iris. \nAl sur, Ruta 36.
-\w[signskin4]\C[8]Ruta 37.\nAl norte, Ciudad Iris. \nAl sur, Ruta 36.
 ¡Venga, a luchar!
 ¡Venga, a luchar!
 He perdido aún uniendo fuerzas con Shi...

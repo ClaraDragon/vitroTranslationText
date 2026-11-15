@@ -105,22 +105,22 @@ Mejor en otro momento
 [Map124]
 ¡Qué alta es la Torre Batalla!\nMe pregunto cuántas veces más alta que yo será...
 ¡Qué alta es la Torre Batalla!\nMe pregunto cuántas veces más alta que yo será...
-El kimono de kárate es el uniforme de un Luchador.\n¡No hay un atuendo más apropiado para ir a la Torre Batalla!
-El kimono de kárate es el uniforme de un Luchador.\n¡No hay un atuendo más apropiado para ir a la Torre Batalla!
 ¡Te doy la bienvenida al Servicio de Intercambio!\n¿Quieres cambiar tus Puntos de Batalla por algún premio?
 ¡Te doy la bienvenida al Servicio de Intercambio!\n¿Quieres cambiar tus Puntos de Batalla por algún premio?
+El kimono de kárate es el uniforme de un Luchador.\n¡No hay un atuendo más apropiado para ir a la Torre Batalla!
+El kimono de kárate es el uniforme de un Luchador.\n¡No hay un atuendo más apropiado para ir a la Torre Batalla!
 Todo el mundo se asombra cuando ve sola a una niña pequeña como yo en la Torre Batalla.\nEn realidad yo estoy aquí para llevar las apuestas, ¿sabes?
 Todo el mundo se asombra cuando ve sola a una niña pequeña como yo en la Torre Batalla.\nEn realidad yo estoy aquí para llevar las apuestas, ¿sabes?
 Van casi todas a un tal Lionel... ¡Vaya, pero si ese contrincante no ha llegado todavía!
 Van casi todas a un tal Lionel... ¡Vaya, pero si ese contrincante no ha llegado todavía!
-¿Eh? ¿Yo? He venido a la Torre a ver los Concursos Pokémon.\nAunque he oido que en Kanto han construido un complejo dedicado solo a ellos en Ciudad Fucsia.
-¿Eh? ¿Yo? He venido a la Torre a ver los Concursos Pokémon.\nAunque he oido que en Kanto han construido un complejo dedicado solo a ellos en Ciudad Fucsia.
 Algunos Entrenadores solo confían en las capacidades naturales de sus Pokémon.\nSin embargo, las habilidades se pueden mejorar mucho usando objetos en combate.
 Algunos Entrenadores solo confían en las capacidades naturales de sus Pokémon.\nSin embargo, las habilidades se pueden mejorar mucho usando objetos en combate.
 ¡Ay, pero qué tonto soy! ¡Si los objetos como las medicinas no se pueden usar en la Torre Batalla!
 ¡Ay, pero qué tonto soy! ¡Si los objetos como las medicinas no se pueden usar en la Torre Batalla!
 Lo que sí que puedes usar son objetos para mejorar las aptitudes de tus Pokémon.\n¡Mi favorito es Restos!
 Lo que sí que puedes usar son objetos para mejorar las aptitudes de tus Pokémon.\n¡Mi favorito es Restos!
+¿Eh? ¿Yo? He venido a la Torre a ver los Concursos Pokémon.\nAunque he oido que en Kanto han construido un complejo dedicado solo a ellos en Ciudad Fucsia.
+¿Eh? ¿Yo? He venido a la Torre a ver los Concursos Pokémon.\nAunque he oido que en Kanto han construido un complejo dedicado solo a ellos en Ciudad Fucsia.
 Hola, te doy la bienvenida al Centro Pokémon.
 Hola, te doy la bienvenida al Centro Pokémon.
 Aquí tu equipo Pokémon se recuperará por completo.
@@ -137,12 +137,12 @@ Gracias por esperar.\nTu equipo Pokémon ha recobrado toda su energía.
 Gracias por esperar.\nTu equipo Pokémon ha recobrado toda su energía.
 ¡Vuelve cuando quieras!
 ¡Vuelve cuando quieras!
+¡Choke!\wt[10]
+¡Choke!\wt[10]
 Le dije a mi familia que venía a conquistar la Torre Batalla.
 Le dije a mi familia que venía a conquistar la Torre Batalla.
 Pero ahora que he llegado aquí, estoy hecho un flan.\nAyyy... ¿Qué pasará si después de todo me hacen papilla?
 Pero ahora que he llegado aquí, estoy hecho un flan.\nAyyy... ¿Qué pasará si después de todo me hacen papilla?
-¡Choke!\wt[10]
-¡Choke!\wt[10]
 \w[signskin4]\C[8]Bar Talla\n¡Encuentra expertos sobre los Pokémon aquí!
 \w[signskin4]\C[8]Bar Talla\n¡Encuentra expertos sobre los Pokémon aquí!
 ¡Por fin! ¡La Torre Batalla! ¡Cuando los combates fortuitos no te acaban de satisfacer plenamente, lo mejor es venir a combatir contra la!\n¿A que sí? ¿Me equivoco?

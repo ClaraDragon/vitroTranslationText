@@ -24,8 +24,8 @@ La natación fortalece el cuerpo. Es sana.
 \g¡Bien!\nPues sube al barco, que nos vamos.
 Tú te lo pierdes... mira que rechazar ir en mi querido barco...
 Tú te lo pierdes... mira que rechazar ir en mi querido barco...
-¿Quieres algo<<n>>fresquito?
-¿Quieres algo <<n>>fresquito?
+¿Quieres algo fresquito?
+¿Quieres algo fresquito?
 Esto es el Acceso a la Torre Batalla. Va a ser un jaleo si os ponéis a hacer cola aquí.
 Esto es el Acceso a la Torre Batalla. Va a ser un jaleo si os ponéis a hacer cola aquí.
 Yo no necesito flotador.\n¡Voy agarrada a un Pokémon de mar!

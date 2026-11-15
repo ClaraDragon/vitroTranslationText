@@ -691,6 +691,8 @@ El tiempo atmosférico ya no ejerce ninguna influencia.
 ¡Tu equipo ha sido rodeado de púas venenosas!
 ¡Se acerca una tormenta de arena!
 ¡Se acerca una tormenta de arena!
+¡{1} fue quemado!
+¡{1} fue quemado!
 ¡{1} comenzó a cargar energía!
 ¡{1} comenzó a cargar energía!
 ¡Ha explotado el Globo Helio de {1}!
@@ -857,8 +859,6 @@ Pompa de {1} evitó la quemadura
 ¡{1} fue envenenado por el Búnker!
 ¡{1} fue envenenado!
 ¡{1} fue envenenado!
-¡{1} fue quemado!
-¡{1} fue quemado!
 No ha afectado a<br>{1}...
 No ha afectado a<br>{1}...
 ¡{1} es inmune a movimientos de Estado gracias a Cuerpo Áureo!
@@ -3301,6 +3301,8 @@ El teratipo de {1} ha cambiado a {2}.
 ¡La {1} se le entregará a {2}!
 Este Pokémon no puede usar esta Megapiedra.
 Este Pokémon no puede usar esta Megapiedra.
+Este Pokémon no puede usar esta Orbe.
+Este Pokémon no puede usar esta Orbe.
 No se puede usar en la bicicleta.
 No se puede usar en la bicicleta.
 ¡Se ha agotado la batería!<<n>>Para recargarlo, necesitas caminar otros {1} pasos.
@@ -5385,8 +5387,8 @@ On
 On
 Off
 Off
-Activate/Deactivate the controller vibration.
-Activate/Deactivate the controller vibration.
+Activa/Desactiva la vibración del mando.
+Activa/Desactiva la vibración del mando.
 ¿Cuál es tu nombre?
 ¿Cuál es tu nombre?
 ¡No hay espacio para el Pokémon!<<1>>
@@ -7677,8 +7679,8 @@ Has ganado el tercer premio.
 Has ganado el tercer premio.
 ¡Hola! Hoy es {1}.
 ¡Hola! Hoy es {1}.
-Los premios de la tómbola de hoy son:<br>1er Premio: {1}<br>2do Premio: {ball_name}<br>3er Premio: Baya.
-Los premios de la tómbola de hoy son:<br>1er Premio: {1}<br>2do Premio: {ball_name}<br>3er Premio: Baya.
+Los premios de la tómbola de hoy son:<br>1er Premio: {1}<br>2do Premio: {2}<br>3er Premio: Baya.
+Los premios de la tómbola de hoy son:<br>1er Premio: {1}<br>2do Premio: {2}<br>3er Premio: Baya.
 {2:s} {1:d}
 {2:s} {1:d}
 Fichas
@@ -8711,16 +8713,16 @@ No existe respaldo para este slot
 No existe respaldo para este slot
 El autoguardado seleccionado está corrupto.
 El autoguardado seleccionado está corrupto.
-Hay una versión del juego más reciente, descárgala desde <i>'https://pokemonperseida.blogspot.com/p/gs-vitro-descarga.html'</i>
-Hay una versión del juego más reciente, descárgala desde <i>'https://pokemonperseida.blogspot.com/p/gs-vitro-descarga.html'</i>
+Hay una versión del juego más reciente, descárgala desde <i>'#{GAME_DOWNLOAD_URL}'</i>
+Hay una versión del juego más reciente, descárgala desde <i>'#{GAME_DOWNLOAD_URL}'</i>
 ¿Quieres visitar la pagina?<br>(Se abrirá el navegador)
 ¿Quieres visitar la pagina?<br>(Se abrirá el navegador)
 Tu versión actual {1}, versión actualizada {2}
 Tu versión actual {1}, versión actualizada {2}
 Versión del juego: {1}
 Versión del juego: {1}
-No tienes conexión a internet
-No tienes conexión a internet
+No se pudo comprobar la versión. Revisa tu conexión a internet.
+No se pudo comprobar la versión. Revisa tu conexión a internet.
 ¡Tienes la última versión!
 ¡Tienes la última versión!
 Discord del Juego

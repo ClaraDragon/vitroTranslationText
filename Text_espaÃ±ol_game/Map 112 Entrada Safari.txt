@@ -1,9 +1,9 @@
 ﻿# Maps grouped under: Entrada Safari (Highest ID: 112)
 [Map112]
-La Zona Safari...\nCuando uno viene aquí tiene la extraña impresión de estar en un festival de algún país muy lejano.
-La Zona Safari...\nCuando uno viene aquí tiene la extraña impresión de estar en un festival de algún país muy lejano.
 \w[signskin]Zona Safari.\n¡Vive la emoción del mundo salvaje!
 \w[signskin]Zona Safari.\n¡Vive la emoción del mundo salvaje!
+La Zona Safari...\nCuando uno viene aquí tiene la extraña impresión de estar en un festival de algún país muy lejano.
+La Zona Safari...\nCuando uno viene aquí tiene la extraña impresión de estar en un festival de algún país muy lejano.
 Hola, te doy la bienvenida al Centro Pokémon.
 Hola, te doy la bienvenida al Centro Pokémon.
 Aquí tu equipo Pokémon se recuperará por completo.
@@ -34,18 +34,20 @@ Fíjate que a mí me dicen mucho que me parezco a un Slowpoke.\n¡Por algo será
 ... (Yo no soy de muchas palabras.)
 He traído montones de bebidas Pokémon y he montado la parada.\nNo he hecho más que empezar el negocio, pero creo que irá bien...
 He traído montones de bebidas Pokémon y he montado la parada.\nNo he hecho más que empezar el negocio, pero creo que irá bien...
-Anda! ¿Vienes a comprarme algo?\nEspera un momento, que lo tengo todo patas arriba...\n...
-Anda! ¿Vienes a comprarme algo?\nEspera un momento, que lo tengo todo patas arriba...\n...
 ...\nKanga.\wt[10]
 ...\nKanga.\wt[10]
+Anda! ¿Vienes a comprarme algo?\nEspera un momento, que lo tengo todo patas arriba...\n...
+Anda! ¿Vienes a comprarme algo?\nEspera un momento, que lo tengo todo patas arriba...\n...
 ¡He decidido que mi primer Pokémon lo capturaré en la Zona Safari!
 ¡He decidido que mi primer Pokémon lo capturaré en la Zona Safari!
-Bufree.\wt[10]
-Bufree.\wt[10]
 ¡La Zona Safari es un lugar de lo más entretenido!\nHe estado corriendo como un loco detrás de los Pokémon.
 ¡La Zona Safari es un lugar de lo más entretenido!\nHe estado corriendo como un loco detrás de los Pokémon.
 Pero al Jigglypuff que me acompaña no le hace mucha gracia eso y se ha enfurruñado.
 Pero al Jigglypuff que me acompaña no le hace mucha gracia eso y se ha enfurruñado.
+Bufree.\wt[10]
+Bufree.\wt[10]
+Viajo por todo el mundo en<<n>>busca de objetos raros; echa un<<n>>vistazo.
+Viajo por todo el mundo en <<n>>busca de objetos raros; echa un <<n>>vistazo.
 ¡Rueda la Safari Ball bajo el claro cielo azul! \n¡Rueda en la Safari Zone hasta donde quieras tú!\n¡Si te quieres divertir aquí tienes que venir!
 ¡Rueda la Safari Ball bajo el claro cielo azul! \n¡Rueda en la Safari Zone hasta donde quieras tú!\n¡Si te quieres divertir aquí tienes que venir!
 Creo que tiene mucho gancho.\nA lo mejor algún productor me la compra para un anuncio de la tele.
@@ -54,8 +56,6 @@ Creo que tiene mucho gancho.\nA lo mejor algún productor me la compra para un a
 ¡La Zona Safari es algo genial!\n¡La Zona Safari es sensacional!\nCon tantísimos Pokémon... un lugar sin igual...
 Es una canción que me he inventado.\nLa canto mientras paseo por la Zona Safari.
 Es una canción que me he inventado.\nLa canto mientras paseo por la Zona Safari. 
-Viajo por todo el mundo en<<n>>busca de objetos raros; echa un<<n>>vistazo.
-Viajo por todo el mundo en <<n>>busca de objetos raros; echa un <<n>>vistazo.
 Si
 Si
 No

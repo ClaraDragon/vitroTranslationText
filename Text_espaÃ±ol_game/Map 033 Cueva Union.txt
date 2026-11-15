@@ -24,18 +24,18 @@ He estado practicando muchísimo para convertirme en Comefuego.\nChicos, ¡No in
 ¡Guau vaya victoria aplastante!
 Me obligaron a comprar una Colaslowpoke.\nLo siento por el pobre Pokémon.
 Me obligaron a comprar una Colaslowpoke.\nLo siento por el pobre Pokémon.
-¿Te diriges a Pueblo Azalea? Demuestra a mis Pokémon que vales para luchar.
-¿Te diriges a Pueblo Azalea? Demuestra a mis Pokémon que vales para luchar.
-¡Oh, oh, oh!
-¡Oh, oh, oh!
-¡Muy bien! Ya lo he decidido. ¡No me iré hasta que mis Pokémon se hagan más fuertes!
-¡Muy bien! Ya lo he decidido. ¡No me iré hasta que mis Pokémon se hagan más fuertes!
 Merodeo por todas partes en busca de Pokémon. \n¿Tú también? ¡Pues entonces eres mi rival coleccionista!
 Merodeo por todas partes en busca de Pokémon. \n¿Tú también? ¡Pues entonces eres mi rival coleccionista!
 ¡Ugh! Mis pobres Pokémon...
 ¡Ugh! Mis pobres Pokémon...
 Todos los viernes se escucha el rugido de un Pokémon procedente de lo más profundo de la cueva.
 Todos los viernes se escucha el rugido de un Pokémon procedente de lo más profundo de la cueva.
+¿Te diriges a Pueblo Azalea? Demuestra a mis Pokémon que vales para luchar.
+¿Te diriges a Pueblo Azalea? Demuestra a mis Pokémon que vales para luchar.
+¡Oh, oh, oh!
+¡Oh, oh, oh!
+¡Muy bien! Ya lo he decidido. ¡No me iré hasta que mis Pokémon se hagan más fuertes!
+¡Muy bien! Ya lo he decidido. ¡No me iré hasta que mis Pokémon se hagan más fuertes!
 [Map34]
 ¡Bien! ¡Por fin recibo visita!
 ¡Bien! ¡Por fin recibo visita!
@@ -49,14 +49,14 @@ Vivo aquí abajo.\nY tú también podrías si quisieras. Como ves, hay mucho sit
 ¡Fuera...! ¡Lárgate!
 Solo yo y mis Pokémon. ¡Aaah! ¡Me muero de alegría!
 Solo yo y mis Pokémon. ¡Aaah! ¡Me muero de alegría!
-¡Aaarg...!
-¡Aaarg...!
 He venido hasta aquí para estudiar los Pokémon.\n¡Te demostraré mis hallazgos en un combate real!
 He venido hasta aquí para estudiar los Pokémon.\n¡Te demostraré mis hallazgos en un combate real!
 ¡Al final has sido tú quien me ha dado<<n>>una lección!
 ¡Al final has sido tú quien me ha dado <<n>>una lección!
 Debería reunir mis hallazgos y publicarlos.\nPodría hacerme tan famoso como el Profesor Elm.
 Debería reunir mis hallazgos y publicarlos.\nPodría hacerme tan famoso como el Profesor Elm.
+¡Aaarg...!
+¡Aaarg...!
 ¡Steel!\wt[20]
 ¡Steel!\wt[20]
 [Map46]
