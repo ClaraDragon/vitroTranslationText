@@ -1,19 +1,19 @@
 ﻿# Maps grouped under: Ruta 39 (Highest ID: 89)
 [Map89]
+¿Miiiii?
+¿Miiiii?
 Déjame ver de qué son capaces tus Pokémon.
 Déjame ver de qué son capaces tus Pokémon.
 ¡Ooh! Tus Pokémon tienen potencial.
 ¡Ooh! Tus Pokémon tienen potencial.
 ¿Sabes que los Pokémon tienen distintas habilidades? Son como las personas.\nCada uno tiene su propio potencial.
 ¿Sabes que los Pokémon tienen distintas habilidades? Son como las personas.\nCada uno tiene su propio potencial.
-¿Miiiii?
-¿Miiiii?
 \w[signskin4]\C[8]Ruta 39.\nAl sur, Ciudad Olivo. \nAl este, Ruta 38.
 \w[signskin4]\C[8]Ruta 39.\nAl sur, Ciudad Olivo. \nAl este, Ruta 38.
-¡Miiiii!
-¡Miiiii!
 \w[signskin2]\C[10]Granja Mu-mu. \n¡Prueba nuestra rica leche fresca!
 \w[signskin2]\C[10]Granja Mu-mu. \n¡Prueba nuestra rica leche fresca!
+¡Miiiii!
+¡Miiiii!
 Acabo de volver a Ciudad Olivo.\n¿Te apetece luchar con los Pokémon?
 Acabo de volver a Ciudad Olivo.\n¿Te apetece luchar con los Pokémon?
 ¡Aarg!
@@ -28,6 +28,8 @@ Al final no he podido presumir de<<n>>Pikachu...
 Al final no he podido presumir de <<n>>Pikachu...
 ¡Los Pokéfans tenemos por norma no escuchar a la gente presumida!
 ¡Los Pokéfans tenemos por norma no escuchar a la gente presumida!
+¡Auros!
+¡Auros!
 \tg[Lt. Surge]¡Eh, tú!\n¿Quieres que nos hagamos una foto para recordar nuestro encuentro?
 \tg[Lt. Surge]¡Eh, tú!\n¿Quieres que nos hagamos una foto para recordar nuestro encuentro?
 \tg[Lt. Surge]¡Muy bien!\n¡Venga, quiero ver una sonrisa de oreja a oreja!
@@ -36,18 +38,16 @@ Al final no he podido presumir de <<n>>Pikachu...
 \tg[Lt. Surge]¡Guau! ¡Ha salido una foto genial!\n¡Gracias, Ruta 39!
 \tg[Lt. Surge]¿Cómo que no?\nBueno, a ver si la próxima vez estás más de humor...
 \tg[Lt. Surge]¿Cómo que no?\nBueno, a ver si la próxima vez estás más de humor...
-¡Auros!
-¡Auros!
+Poké Ball Perdida
+Poké Ball Perdida
+\w[menuskin]\C[8]Deberías entregárselo a su dueño.
+\w[menuskin]\C[8]Deberías entregárselo a su dueño.
 ¡Qué Pokémon más encantadores!\nEnseñemos nuestros Pokémon al mismo tiempo.
 ¡Qué Pokémon más encantadores!\nEnseñemos nuestros Pokémon al mismo tiempo.
 No me importa perder.
 No me importa perder.
 ¿Sabes algo sobre los Pokémon bebés?\n¡Seguro que son adorables!
 ¿Sabes algo sobre los Pokémon bebés?\n¡Seguro que son adorables!
-Poké Ball Perdida
-Poké Ball Perdida
-\w[menuskin]\C[8]Deberías entregárselo a su dueño.
-\w[menuskin]\C[8]Deberías entregárselo a su dueño.
 ¡Oh, a ver...!\n¿Eso que llevas ahí es una Pokédex?
 ¡Oh, a ver...!\n¿Eso que llevas ahí es una Pokédex?
 ¡Qué recuerdos me trae!\nYo soy Baoba.

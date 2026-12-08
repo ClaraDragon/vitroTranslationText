@@ -30,16 +30,34 @@ Vuelve por donde has venido.
 Vuelve por donde has venido.
 Con todo el revuelo que ha causado el regreso del Team Rocket, los de arriba nos han dado la orden de cortar el paso.
 Con todo el revuelo que ha causado el regreso del Team Rocket, los de arriba nos han dado la orden de cortar el paso.
-¡Espera un momento!
-¡Espera un momento!
-Este camino lleva al Monte Plateado. Ahí habitan Pokémon demasiado fuertes. Tú todavía no estás preparado.\nSería mejor que lo dejaras correr.
-Este camino lleva al Monte Plateado. Ahí habitan Pokémon demasiado fuertes. Tú todavía no estás preparado.\nSería mejor que lo dejaras correr.
+La MT37 contiene Tormenta Arena.
+La MT37 contiene Tormenta Arena.
+Este movimiento daña a todos los combatientes. \nSin embargo, no afecta a los de tipo Roca, Tierra o Acero.
+Este movimiento daña a todos los combatientes. \nSin embargo, no afecta a los de tipo Roca, Tierra o Acero.
+Hay otras formas de protegerse de sus efectos, pero mejor que las descubras por tu cuenta. Je, je.
+Hay otras formas de protegerse de sus efectos, pero mejor que las descubras por tu cuenta. Je, je.
+Vaya... Al final alguien me ha encontrado.
+Vaya... Al final alguien me ha encontrado.
+Decidí escapar de los focos y refugiarme en este lugar tranquilo donde nadie me agobie.
+Decidí escapar de los focos y refugiarme en este lugar tranquilo donde nadie me agobie.
+¿Eh? ¿No eres de un equipo de televisión? \n¿Entonces eres fan?
+¿Eh? ¿No eres de un equipo de televisión? \n¿Entonces eres fan?
+Haberlo dicho antes.\nMmm... Mira, no le digas a nadie que me has visto aquí y te daré esto a cambio.
+Haberlo dicho antes.\nMmm... Mira, no le digas a nadie que me has visto aquí y te daré esto a cambio.
+Contiene Ala de Acero.\nLa ropa que llevé en mis primeras actuaciones estaba inspirada en este movimiento...
+Contiene Ala de Acero.\nLa ropa que llevé en mis primeras actuaciones estaba inspirada en este movimiento...
+Ah... Ser una estrella es tan sacrificado.\nPor mucho que pasen los años, aún hay gente que viene a buscarme.
+Ah... Ser una estrella es tan sacrificado.\nPor mucho que pasen los años, aún hay gente que viene a buscarme.
 Por el oeste se va al Monte Plateado y por el este a la región de Kanto.\nSi vas a enfrentarte al Alto Mando, ve al norte.
 Por el oeste se va al Monte Plateado y por el este a la región de Kanto.\nSi vas a enfrentarte al Alto Mando, ve al norte.
 Pero bueno... ¡tú que has vencido al Campeón ya debes de saber estas cosas!
 Pero bueno... ¡tú que has vencido al Campeón ya debes de saber estas cosas!
+¡Espera un momento!
+¡Espera un momento!
 Por aquí se va a Kanto, pero... de momento este camino está bloqueado.
 Por aquí se va a Kanto, pero... de momento este camino está bloqueado.
+¡Feaaarooow!\wt[10]
+¡Feaaarooow!\wt[10]
 Sí
 Sí
 No

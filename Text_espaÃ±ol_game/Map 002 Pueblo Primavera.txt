@@ -1,11 +1,5 @@
 ﻿# Maps grouped under: Pueblo Primavera (Highest ID: 2)
 [Map2]
-\w[menuskin]\C[8]Algo pasa en el Laboratorio.
-\w[menuskin]\C[8]Algo pasa en el Laboratorio.
-\tg[Voz de Elm]¿¡P-PERO QUÉ HACES ENTRANDO POR LA VENTANA!?
-\tg[Voz de Elm]¿¡P-PERO QUÉ HACES ENTRANDO POR LA VENTANA!?
-\tg[Voz de Elm]¡AL LADRÓN!
-\tg[Voz de Elm]¡AL LADRÓN!
 Oye, ¿desde cuándo tienes un Pokémon tan adorable? ¡Quiero uno igual!
 Oye, ¿desde cuándo tienes un Pokémon tan adorable? ¡Quiero uno igual!
 Hola, \PN. Recuerda que salir del pueblo sin un Pokémon sería una imprudencia.
@@ -30,16 +24,20 @@ Perdí el anillo cuando daba mi paseo diario por la Ruta 29...
 Perdí el anillo cuando daba mi paseo diario por la Ruta 29...
 Si es que de verdad...\n¿Ves? Esto es lo que pasa cuando sales del pueblo.
 Si es que de verdad...\n¿Ves? Esto es lo que pasa cuando sales del pueblo.
-Esta melodía me me recuerda a casa.
-Esta melodía me me recuerda a casa.
-\tg[Oak]Pues nada, aquí nos despedimos. Recuerda el encargo de Elm, que si le tenemos que dejar a ese hombre la tarea de salir de casa\..\..\..
-\tg[Oak]Pues nada, aquí nos despedimos. Recuerda el encargo de Elm, que si le tenemos que dejar a ese hombre la tarea de salir de casa\..\..\..
-\tg[Oak]¡Ah! Y voy a darte mi número de teléfono por lo que pudiera pasar.
-\tg[Oak]¡Ah! Y voy a darte mi número de teléfono por lo que pudiera pasar.
-Profesor Oak
-Profesor Oak
-\tg[Oak]¡Nos volveremos a ver, \PN!
-\tg[Oak]¡Nos volveremos a ver, \PN!
+\w[menuskin]\C[8]Algo pasa en el Laboratorio.
+\w[menuskin]\C[8]Algo pasa en el Laboratorio.
+\tg[Voz de Elm]¿¡P-PERO QUÉ HACES ENTRANDO POR LA VENTANA!?
+\tg[Voz de Elm]¿¡P-PERO QUÉ HACES ENTRANDO POR LA VENTANA!?
+\tg[Voz de Elm]¡AL LADRÓN!
+\tg[Voz de Elm]¡AL LADRÓN!
+\tg[Chico Pelirrojo]\..\..\..
+\tg[Chico Pelirrojo]\..\..\..
+\tg[Chico Pelirrojo]Así que este es el famoso Laboratorio Pokémon de Elm, ¿eh?
+\tg[Chico Pelirrojo]Así que este es el famoso Laboratorio Pokémon de Elm, ¿eh?
+\tg[Chico Pelirrojo]¡Vaya piltrafa está hecho!
+\tg[Chico Pelirrojo]¡Vaya piltrafa está hecho!
+\tg[Chico Pelirrojo]¿¡Qué estás mirando!?\....
+\tg[Chico Pelirrojo]¿¡Qué estás mirando!?\....
 \tg[\v[14]]¡Ah! Ahí estabas, te estaba buscando por todas partes.
 \tg[\v[14]]¡Ah! Ahí estabas, te estaba buscando por todas partes.
 \tg[\v[14]]¡Buenos días, \PN!
@@ -52,14 +50,16 @@ Profesor Oak
 \tg[\v[14]]En fin, no te entretengo más.\n¡Te veo luego!
 \tg[\v[14]]¡Vamos, Marill!
 \tg[\v[14]]¡Vamos, Marill!
-\tg[Chico Pelirrojo]\..\..\..
-\tg[Chico Pelirrojo]\..\..\..
-\tg[Chico Pelirrojo]Así que este es el famoso Laboratorio Pokémon de Elm, ¿eh?
-\tg[Chico Pelirrojo]Así que este es el famoso Laboratorio Pokémon de Elm, ¿eh?
-\tg[Chico Pelirrojo]¡Vaya piltrafa está hecho!
-\tg[Chico Pelirrojo]¡Vaya piltrafa está hecho!
-\tg[Chico Pelirrojo]¿¡Qué estás mirando!?\....
-\tg[Chico Pelirrojo]¿¡Qué estás mirando!?\....
+\tg[Oak]Pues nada, aquí nos despedimos. Recuerda el encargo de Elm, que si le tenemos que dejar a ese hombre la tarea de salir de casa\..\..\..
+\tg[Oak]Pues nada, aquí nos despedimos. Recuerda el encargo de Elm, que si le tenemos que dejar a ese hombre la tarea de salir de casa\..\..\..
+\tg[Oak]¡Ah! Y voy a darte mi número de teléfono por lo que pudiera pasar.
+\tg[Oak]¡Ah! Y voy a darte mi número de teléfono por lo que pudiera pasar.
+Profesor Oak
+Profesor Oak
+\tg[Oak]¡Nos volveremos a ver, \PN!
+\tg[Oak]¡Nos volveremos a ver, \PN!
+Esta melodía me me recuerda a casa.
+Esta melodía me me recuerda a casa.
 \w[signskin2]\C[10]Pueblo Primavera.\nDonde soplan aires nuevos.
 \w[signskin2]\C[10]Pueblo Primavera.\nDonde soplan aires nuevos.
 \tg[Chico Pelirrojo]¿Quién narices eres tú?
@@ -94,12 +94,12 @@ Grrr... ¿Feliz de haber ganado?
 ¡Es súper peligroso salir sin un Pokémon!\nDe camino hacia la siguiente ciudad te encontrarás Pokémon salvajes que te atacarán.
 ¿¡Cuándo vas a dejar de intentar salir sin un Pokémon!?
 ¿¡Cuándo vas a dejar de intentar salir sin un Pokémon!?
+\w[signskin5]Casa de \v[14].
+\w[signskin5]Casa de \v[14].
 ¡Hey, \PN!\n¿Sabías que el Pokégear último modelo viene con fondos de pantalla intercambiables?
 ¡Hey, \PN!\n¿Sabías que el Pokégear último modelo viene con fondos de pantalla intercambiables?
 ¡La tecnología no solo es fascinante, ahora también es estética!
 ¡La tecnología no solo es fascinante, ahora también es estética!
-\w[signskin5]Casa de \v[14].
-\w[signskin5]Casa de \v[14].
 [Map6]
 \tg[\v[14]]¡Ey, \PN!\nEl Profesor Elm me preguntó por ti. ¿Ya has ido a verle al Laboratorio?
 \tg[\v[14]]¡Ey, \PN!\nEl Profesor Elm me preguntó por ti. ¿Ya has ido a verle al Laboratorio? 

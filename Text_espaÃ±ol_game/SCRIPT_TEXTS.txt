@@ -27,6 +27,48 @@ Pokédex
 Pokédex
 Pokédex Nacional
 Pokédex Nacional
+zero
+zero
+one
+one
+two
+two
+three
+three
+four
+four
+five
+five
+six
+six
+seven
+seven
+eight
+eight
+nine
+nine
+ten
+ten
+eleven
+eleven
+twelve
+twelve
+thirteen
+thirteen
+fourteen
+fourteen
+fifteen
+fifteen
+sixteen
+sixteen
+seventeen
+seventeen
+eighteen
+eighteen
+nineteen
+nineteen
+twenty
+twenty
 <ac>{1:02d}:{2:02d}
 <ac>{1:02d}:{2:02d}
 # Se esperaba una identificación de sección al inicio del archivo (línea {1})
@@ -691,8 +733,6 @@ El tiempo atmosférico ya no ejerce ninguna influencia.
 ¡Tu equipo ha sido rodeado de púas venenosas!
 ¡Se acerca una tormenta de arena!
 ¡Se acerca una tormenta de arena!
-¡{1} fue quemado!
-¡{1} fue quemado!
 ¡{1} comenzó a cargar energía!
 ¡{1} comenzó a cargar energía!
 ¡Ha explotado el Globo Helio de {1}!
@@ -701,8 +741,8 @@ El tiempo atmosférico ya no ejerce ninguna influencia.
 ¡{1} usó su {2} y dañó a {3}!
 ¡{2} de {1} subió al máximo su {3}!
 ¡{2} de {1} subió al máximo su {3}!
-Pompa de {1} evitó la quemadura
-Pompa de {1} evitó la quemadura
+¡{2} de {1} evitó la quemadura!
+¡{2} de {1} evitó la quemadura!
 ¡{1} ha sacado una {2} a {3}!
 ¡{1} ha sacado una {2} a {3}!
 ¡{1} regresa gracias al {2}!
@@ -859,12 +899,16 @@ Pompa de {1} evitó la quemadura
 ¡{1} fue envenenado por el Búnker!
 ¡{1} fue envenenado!
 ¡{1} fue envenenado!
+¡{1} fue quemado!
+¡{1} fue quemado!
 No ha afectado a<br>{1}...
 No ha afectado a<br>{1}...
 ¡{1} es inmune a movimientos de Estado gracias a Cuerpo Áureo!
 ¡{1} es inmune a movimientos de Estado gracias a Cuerpo Áureo!
 ¡{1} es inmune a movimientos de tipo Tierra gracias a Levitación!
 ¡{1} es inmune a movimientos de tipo Tierra gracias a Levitación!
+¡{1} es inmune a movimientos de tipo Tierra gracias a Impulso Anguila!
+¡{1} es inmune a movimientos de tipo Tierra gracias a Impulso Anguila!
 ¡{1} evita los movimientos de tipo Tierra gracias al Globo Helio!
 ¡{1} evita los movimientos de tipo Tierra gracias al Globo Helio!
 ¡{1} evita los movimientos de tipo Tierra con Levitón!
@@ -1895,6 +1939,8 @@ Mega Aro
 ¡{1}, es suficiente! ¡Regresa!
 ¿Quieres cambiar de Pokémon?
 ¿Quieres cambiar de Pokémon?
+¡{1} ha cambiado a su Forma Héroe!
+¡{1} ha cambiado a su Forma Héroe!
 ¡Adelante! ¡{1}!
 ¡Adelante! ¡{1}!
 ¡Tú puedes! ¡{1}!
@@ -2969,6 +3015,8 @@ Pareja de la Guardería
 Pareja de la Guardería
 Huevo
 Huevo
+¡{1} ha aprendido {2} gracias a la Hierba Copia!
+¡{1} ha aprendido {2} gracias a la Hierba Copia!
 Domingo
 Domingo
 Lunes
@@ -3039,6 +3087,154 @@ Otoño
 Otoño
 Invierno
 Invierno
+Altavoz: ¡Ding-dong!<<1>>
+Altavoz: ¡Ding-dong!<<1>>
+Altavoz: ¡Tu partida de Safari ha terminado!
+Altavoz: ¡Tu partida de Safari ha terminado!
+Anunciador: ¡Te has quedado sin Safari Balls! ¡Fin del juego!
+Anunciador: ¡Te has quedado sin Safari Balls! ¡Fin del juego!
+Rafa
+Rafa
+Sam
+Sam
+Tino
+Tino
+Benito
+Benito
+Guille
+Guille
+Maura
+Maura
+Cindy
+Cindy
+Kai
+Kai
+Samuel
+Samuel
+Koldo
+Koldo
+# No hay Pokémon salvajes en el mapa {1}, por lo que se cancela el concurso.
+# No hay Pokémon salvajes en el mapa {1}, por lo que se cancela el concurso.
+Compet Balls: {1}
+Compet Balls: {1}
+Ya has capturado un {1}.
+Ya has capturado un {1}.
+<c3={8}>Anterior Pokémon:</c3><<n>><b>{1} Nv.{2}</b> <c3={7}>PS: {3}</c3><<n>><c3={8}>Este Pokémon:</c3><<n>><b>{4}</b> Nv.{5} <c3={7}PS: {6}</c3>
+<c3={8}>Anterior Pokémon:</c3><<n>> <b>{1} Nv.{2}</b> <c3={7}>PS: {3}</c3><<n>><c3={8}>Este Pokémon:</c3><<n>> <b>{4}</b> Nv.{5} <c3={7}PS: {6}</c3>
+<c3={8}>Anterior:</c3><br><c3={7}>{1} Nv. {2}</c3><br><c3={7}>PS:{2}</c3><br><c3={8}>Nuevo:</c3><br><c3={7}>{4} Nv. {5}</c3><br><c3={7}>PS:{6}</c3>
+<c3={8}>Anterior:</c3><br><c3={7}>{1} Nv. {2}</c3><br><c3={7}>PS:{2}</c3><br><c3={8}>Nuevo:</c3><br><c3={7}>{4} Nv. {5}</c3><br><c3={7}>PS:{6}</c3>
+¿Quieres cambiar a {1} por {2}?
+¿Quieres cambiar a {1} por {2}?
+¡{1} capturado!
+¡{1} capturado!
+Anterior:
+Anterior:
+Nuevo:
+Nuevo:
+Nv.{1}
+Nv.{1}
+Este rival ha dado un error y se considera superado para que puedas continuar.
+Este rival ha dado un error y se considera superado para que puedas continuar.
+Elegir una batalla.
+Elegir una batalla.
+The combined levels exceed {1:d}.
+The combined levels exceed {1:d}.
+Pokémon can't be the same.
+Pokémon can't be the same.
+No identical hold items.
+No identical hold items.
+No identical nicknames.
+No identical nicknames.
+Choose a Pokémon.
+Choose a Pokémon.
+{1} Pokémon are needed.
+{1} Pokémon are needed.
+No more than {1} Pokémon may enter.
+No more than {1} Pokémon may enter.
+This team is not allowed.
+This team is not allowed.
+{1} is not allowed.
+{1} is not allowed.
+STANDARD Cup
+STANDARD Cup
+DOUBLE Cup
+DOUBLE Cup
+FANCY Cup
+FANCY Cup
+LITTLE Cup
+LITTLE Cup
+LIGHT Cup
+LIGHT Cup
+¡Aquí vengo!
+¡Aquí vengo!
+¡Si! ¡Yo gané!
+¡Si! ¡Yo gané!
+¡Hombre! ¡He perdido!
+¡Hombre! ¡He perdido!
+Preparándose para generar equipos
+Preparándose para generar equipos
+Generando equipos ({1} de {2})
+Generando equipos ({1} de {2})
+Simulando batallas ({1} de {2})
+Simulando batallas ({1} de {2})
+Escribiendo resultados
+Escribiendo resultados
+¿Generar equipos de Pokémon para este desafío?
+¿Generar equipos de Pokémon para este desafío?
+NO
+NO
+SI, USAR EXISTENTE
+SI, USAR EXISTENTE
+SI, USAR NUEVO
+SI, USAR NUEVO
+SI
+SI
+Elegir el desafío.
+Elegir el desafío.
+Este desafío usará la lista de Pokémon de {1}.
+Este desafío usará la lista de Pokémon de {1}.
+Esto podría tomar un buen tiempo. ¿Estás seguro?
+Esto podría tomar un buen tiempo. ¿Estás seguro?
+Generación de equipos completada.
+Generación de equipos completada.
+{1} - {2} POKéMON
+{1} - {2} POKéMON
+Elige el primer Pokémon.
+Elige el primer Pokémon.
+Elige el segundo Pokémon.
+Elige el segundo Pokémon.
+Elige el tercer Pokémon.
+Elige el tercer Pokémon.
+POKÉMON INTERCAMBIO
+POKÉMON INTERCAMBIO
+Selecciona el Pokémon para aceptar.
+Selecciona el Pokémon para aceptar.
+SALIR
+SALIR
+Seleccionar el Pokémon para intercambiar.
+Seleccionar el Pokémon para intercambiar.
+INTERCAMB. POKÉMON
+INTERCAMB. POKÉMON
+POKéMON PRESTADO
+POKéMON PRESTADO
+DATOS
+DATOS
+NO SELECC.
+NO SELECC.
+PRESTAR
+PRESTAR
+OTROS
+OTROS
+¿Estos tres Pokémon están bien?
+¿Estos tres Pokémon están bien?
+CAMBIO
+CAMBIO
+SEL. OTRO
+SEL. OTRO
+¿Aceptar este Pokémon?
+¿Aceptar este Pokémon?
+¿Salir del intercambio?
+¿Salir del intercambio?
 PkMn Trainer
 PkMn Trainer
 <c3={3}>{1} {2}</c3>
@@ -3769,12 +3965,8 @@ Por Máquina Tecnica:
 Por Máquina Tecnica:
 {1}/{2}
 {1}/{2}
-SALIR
-SALIR
 CONFIRMAR
 CONFIRMAR
-Nv.{1}
-Nv.{1}
 Nv. Medio {1} (R: {2})
 Nv. Medio {1} (R: {2})
 Ingrese un mensaje (máx. {1} caracteres).
@@ -4469,6 +4661,10 @@ Tomaste {1}.
 Tomaste {1}.
 ¡Ahora lleva {1}!
 ¡Ahora lleva {1}!
+Quitar Exp.
+Quitar Exp.
+Dar Exp.
+Dar Exp.
 Saltar
 Saltar
 Paisaje
@@ -4579,6 +4775,10 @@ Regresar al menú anterior.
 \se[computeropen]{1} encendió el PC.
 ¿A qué PC quieres acceder?
 ¿A qué PC quieres acceder?
+Los Pokémon de esta caja ganarán experiencia.
+Los Pokémon de esta caja ganarán experiencia.
+Los Pokémon de esta caja no ganarán experiencia.
+Los Pokémon de esta caja no ganarán experiencia.
 \se[]¡{1} ha salido del huevo!\wt[80]
 \se[]¡{1} ha salido del huevo!\wt[80]
 ¿Quieres darle un apodo al {1} recién nacido?
@@ -4631,8 +4831,6 @@ Este {1} está listo para abrir su corazón. Sin embargo, debe haber al menos un
 Este {1} está listo para abrir su corazón. Sin embargo, debe haber al menos un Pokémon normal en la cámara para completar la ceremonia de purificación.
 MOVER
 MOVER
-DATOS
-DATOS
 SACAR
 SACAR
 INTERCAMBIAR
@@ -5071,146 +5269,6 @@ Duplicación en almacenamiento aún no implementada.
 ¿Estás seguro de que quieres borrar este Pokémon?
 El Pokémon fue borrado.
 El Pokémon fue borrado.
-Altavoz: ¡Ding-dong!<<1>>
-Altavoz: ¡Ding-dong!<<1>>
-Altavoz: ¡Tu partida de Safari ha terminado!
-Altavoz: ¡Tu partida de Safari ha terminado!
-Anunciador: ¡Te has quedado sin Safari Balls! ¡Fin del juego!
-Anunciador: ¡Te has quedado sin Safari Balls! ¡Fin del juego!
-Rafa
-Rafa
-Sam
-Sam
-Tino
-Tino
-Benito
-Benito
-Guille
-Guille
-Maura
-Maura
-Cindy
-Cindy
-Kai
-Kai
-Samuel
-Samuel
-Koldo
-Koldo
-# No hay Pokémon salvajes en el mapa {1}, por lo que se cancela el concurso.
-# No hay Pokémon salvajes en el mapa {1}, por lo que se cancela el concurso.
-Compet Balls: {1}
-Compet Balls: {1}
-Ya has capturado un {1}.
-Ya has capturado un {1}.
-<c3={8}>Anterior Pokémon:</c3><<n>><b>{1} Nv.{2}</b> <c3={7}>PS: {3}</c3><<n>><c3={8}>Este Pokémon:</c3><<n>><b>{4}</b> Nv.{5} <c3={7}PS: {6}</c3>
-<c3={8}>Anterior Pokémon:</c3><<n>> <b>{1} Nv.{2}</b> <c3={7}>PS: {3}</c3><<n>><c3={8}>Este Pokémon:</c3><<n>> <b>{4}</b> Nv.{5} <c3={7}PS: {6}</c3>
-<c3={8}>Anterior:</c3><br><c3={7}>{1} Nv. {2}</c3><br><c3={7}>PS:{2}</c3><br><c3={8}>Nuevo:</c3><br><c3={7}>{4} Nv. {5}</c3><br><c3={7}>PS:{6}</c3>
-<c3={8}>Anterior:</c3><br><c3={7}>{1} Nv. {2}</c3><br><c3={7}>PS:{2}</c3><br><c3={8}>Nuevo:</c3><br><c3={7}>{4} Nv. {5}</c3><br><c3={7}>PS:{6}</c3>
-¿Quieres cambiar a {1} por {2}?
-¿Quieres cambiar a {1} por {2}?
-¡{1} capturado!
-¡{1} capturado!
-Anterior:
-Anterior:
-Nuevo:
-Nuevo:
-Elegir una batalla.
-Elegir una batalla.
-The combined levels exceed {1:d}.
-The combined levels exceed {1:d}.
-Pokémon can't be the same.
-Pokémon can't be the same.
-No identical hold items.
-No identical hold items.
-No identical nicknames.
-No identical nicknames.
-Choose a Pokémon.
-Choose a Pokémon.
-{1} Pokémon are needed.
-{1} Pokémon are needed.
-No more than {1} Pokémon may enter.
-No more than {1} Pokémon may enter.
-This team is not allowed.
-This team is not allowed.
-{1} is not allowed.
-{1} is not allowed.
-STANDARD Cup
-STANDARD Cup
-DOUBLE Cup
-DOUBLE Cup
-FANCY Cup
-FANCY Cup
-LITTLE Cup
-LITTLE Cup
-LIGHT Cup
-LIGHT Cup
-¡Aquí vengo!
-¡Aquí vengo!
-¡Si! ¡Yo gané!
-¡Si! ¡Yo gané!
-¡Hombre! ¡He perdido!
-¡Hombre! ¡He perdido!
-Preparándose para generar equipos
-Preparándose para generar equipos
-Generando equipos ({1} de {2})
-Generando equipos ({1} de {2})
-Simulando batallas ({1} de {2})
-Simulando batallas ({1} de {2})
-Escribiendo resultados
-Escribiendo resultados
-¿Generar equipos de Pokémon para este desafío?
-¿Generar equipos de Pokémon para este desafío?
-NO
-NO
-SI, USAR EXISTENTE
-SI, USAR EXISTENTE
-SI, USAR NUEVO
-SI, USAR NUEVO
-SI
-SI
-Elegir el desafío.
-Elegir el desafío.
-Este desafío usará la lista de Pokémon de {1}.
-Este desafío usará la lista de Pokémon de {1}.
-Esto podría tomar un buen tiempo. ¿Estás seguro?
-Esto podría tomar un buen tiempo. ¿Estás seguro?
-Generación de equipos completada.
-Generación de equipos completada.
-{1} - {2} POKéMON
-{1} - {2} POKéMON
-Elige el primer Pokémon.
-Elige el primer Pokémon.
-Elige el segundo Pokémon.
-Elige el segundo Pokémon.
-Elige el tercer Pokémon.
-Elige el tercer Pokémon.
-POKÉMON INTERCAMBIO
-POKÉMON INTERCAMBIO
-Selecciona el Pokémon para aceptar.
-Selecciona el Pokémon para aceptar.
-Seleccionar el Pokémon para intercambiar.
-Seleccionar el Pokémon para intercambiar.
-INTERCAMB. POKÉMON
-INTERCAMB. POKÉMON
-POKéMON PRESTADO
-POKéMON PRESTADO
-NO SELECC.
-NO SELECC.
-PRESTAR
-PRESTAR
-OTROS
-OTROS
-¿Estos tres Pokémon están bien?
-¿Estos tres Pokémon están bien?
-CAMBIO
-CAMBIO
-SEL. OTRO
-SEL. OTRO
-¿Aceptar este Pokémon?
-¿Aceptar este Pokémon?
-¿Salir del intercambio?
-¿Salir del intercambio?
 {1}{2}<c2=06644bd2><<n>>PS: {3}
 {1}{2}<c2=06644bd2><<r>><<n>>PS: {3}
 {1}: {2}
@@ -5447,14 +5505,6 @@ Las fuentes se instalaron exitosamente.<<1>>
 ¿Quieres reiniciar el juego para aplicar los cambios?
 Para instalar las fuentes apropiadas, copie los archivos de la carpeta Fonts del juego a la carpeta Fonts del Panel de Control.
 Para instalar las fuentes apropiadas, copie los archivos de la carpeta Fonts del juego a la carpeta Fonts del Panel de Control.
-Localización
-Localización
-Elige la localización para los nombres de movimientos, objetos y habilidades.
-Elige la localización para los nombres de movimientos, objetos y habilidades.
-Elige el idioma que prefieras.
-Elige el idioma que prefieras.
-IDIOMA / LANGUAGE / LANGUE / SPRACHE
-IDIOMA / LANGUAGE / LANGUE / SPRACHE
 El editor ha detectado que los datos del tileset fueron editados recientemente en RPG Maker XP.
 El editor ha detectado que los datos del tileset fueron editados recientemente en RPG Maker XP.
 ¿Quieres cargar estos cambios recientes?
@@ -5487,6 +5537,14 @@ Establecer la etiqueta del terreno.
 # Name: {1}
 {1:03d}: {2:s}
 {1:03d}: {2:s}
+Localización
+Localización
+Elige la localización para los nombres de movimientos, objetos y habilidades.
+Elige la localización para los nombres de movimientos, objetos y habilidades.
+Elige el idioma que prefieras.
+Elige el idioma que prefieras.
+IDIOMA / LANGUAGE / LANGUE / SPRACHE
+IDIOMA / LANGUAGE / LANGUE / SPRACHE
 Permite realizar una exhibición muy llamativa.
 Permite realizar una exhibición muy llamativa.
 Evita que el Pokémon sea intimidado en una ocasión.
@@ -5915,6 +5973,8 @@ Bien, bien... ¡Así es como ha de ser!
 ¡No puedes llegar a ser campeón si no sabes usar, ¡Restaurar Todito!
 ¡Nunca serás un verdadero campeón si no sabes usar un Restaurar Todo!
 ¡Nunca serás un verdadero campeón si no sabes usar un Restaurar Todo!
+... ...
+... ...
 ¡Vaya!<br>Parece que confías mucho en tus posibilidades...
 ¡Vaya!<br>Parece que confías mucho en tus posibilidades...
 ¿Alguien como tú va a derrotarme?<br>Debe de ser una broma.
@@ -6479,6 +6539,8 @@ Movimientos de Campo
 <ac>En tu aventura encontrarás obstáculos de todo tipo; para deshacerte de ellos, puedes usar los movimientos de campo.<br>Puedes comprobar qué movimientos tiene cada Pokémon desde el menú de datos.
 Autoguardado
 Autoguardado
+La partida se guarda automáticamente al visitar un Centro Pokémon o tras eventos importantes de la historia.<br><br>También puedes cargar una copia de seguridad desde el menú principal.
+La partida se guarda automáticamente al visitar un Centro Pokémon o tras eventos importantes de la historia.<br><br>También puedes cargar una copia de seguridad desde el menú principal.
 La partida se guarda al visitar un Centro Pokémon o tras eventos importantes de la historia.<br><br>Puedes desactivar esto en el menú de opciones o cargar una copia de seguridad desde el menú principal.
 La partida se guarda al visitar un Centro Pokémon o tras eventos importantes de la historia.<br><br>Puedes desactivar esto en el menú de opciones o cargar una copia de seguridad desde el menú principal.
 Cura rápida
@@ -6491,6 +6553,10 @@ Megaevoluciones descontroladas
 Megaevoluciones descontroladas
 <ac>A lo largo de Johto encontrarás Pokémon afectados por los experimentos del Team Rocket que pueden megaevolucionar.<br>Al derrotarlos, obtendrás sus megapiedras.<br>¡Prepara tu estrategia, son más fuertes de lo normal!
 <ac>A lo largo de Johto encontrarás Pokémon afectados por los experimentos del Team Rocket que pueden megaevolucionar.<br>Al derrotarlos, obtendrás sus megapiedras.<br>¡Prepara tu estrategia, son más fuertes de lo normal!
+Caja de Entrenamiento
+Caja de Entrenamiento
+Tus pokémon en el PC tambien pueden ganar experiencia, con las caja de entrenamiento puedes escoger si los pokémon en esa caja ganarán experiencia o no. Puedes activar o desactivar esta opción seleccionando la caja.
+Tus pokémon en el PC tambien pueden ganar experiencia, con las caja de entrenamiento puedes escoger si los pokémon en esa caja ganarán experiencia o no. Puedes activar o desactivar esta opción seleccionando la caja.
 <ac>{1}</ac>
 <ac>{1}</ac>
 <ac>Tip not defined.</ac>
@@ -7575,6 +7641,10 @@ Si un Pokémon se debilita, no puede ser revivido.
 Si un Pokémon se debilita, no puede ser revivido.
 Los Pokémon salvajes y combates son aleatorios.
 Los Pokémon salvajes y combates son aleatorios.
+Parece que esta es tu primera partida; recomendamos no activar el modo Random y disfrutar primero de la experiencia original del juego.
+Parece que esta es tu primera partida; recomendamos no activar el modo Random y disfrutar primero de la experiencia original del juego.
+¿Quieres activarlo pese a todo?
+¿Quieres activarlo pese a todo?
 ¿Quieres continuar con esta configuración?
 ¿Quieres continuar con esta configuración?
 Configuración extra del Modo Random
@@ -7623,6 +7693,34 @@ Urbe misteriosa sita en terreno ganado a la montaña.
 Urbe misteriosa sita en terreno ganado a la montaña.
 Esta ubicación no se ha desbloqueado todavía.
 Esta ubicación no se ha desbloqueado todavía.
+Selecciona con que dificultad quieres jugar.
+Selecciona con que dificultad quieres jugar.
+Dificultad Clásica
+Dificultad Clásica
+Dificultad Casual
+Dificultad Casual
+Modo Combates Dobles
+Modo Combates Dobles
+Modo donde los rivales mejoran progresivamente.
+Modo donde los rivales mejoran progresivamente.
+Modo donde los rivales son algo más debiles.
+Modo donde los rivales son algo más debiles.
+Casi todos los combates son dobles. ¡Combinable!
+Casi todos los combates son dobles. ¡Combinable!
+Recuerda que puedes modificar esta configuración en cualquier momento desde el PC de tu habitación.
+Recuerda que puedes modificar esta configuración en cualquier momento desde el PC de tu habitación.
+Modo Doble
+Modo Doble
+Convierte en combates dobles todos las batallas contra entrenadores.
+Convierte en combates dobles todos las batallas contra entrenadores.
+Dificultad
+Dificultad
+Casual
+Casual
+Escoge la dificultad del juego.
+Escoge la dificultad del juego.
+Cambiar dificultad
+Cambiar dificultad
 ¡{1} ha obtenido {2} PB!
 ¡{1} ha obtenido {2} PB!
 Puntos:<<n>><ar>{1}</ar>

@@ -1,0 +1,34 @@
+﻿# Maps grouped under: Ruta 28 (Highest ID: 158)
+[Map158]
+\w[signskin]Monte Plateado.
+\w[signskin]Monte Plateado.
+Hola, te doy la bienvenida al Centro Pokémon.
+Hola, te doy la bienvenida al Centro Pokémon.
+Aquí tu equipo Pokémon se recuperará por completo.
+Aquí tu equipo Pokémon se recuperará por completo.
+¿Quieres que descanse hasta que se reponga?
+¿Quieres que descanse hasta que se reponga?
+Vale, dame unos segundos.
+Vale, dame unos segundos.
+Es posible que algún Pokémon esté infectado por el Pokérus.
+Es posible que algún Pokémon esté infectado por el Pokérus.
+No se sabe gran cosa del Pokérus, salvo que es una forma de vida microscópica que infecta a los Pokémon.\nAl parecer, los Pokémon infectados crecen de una forma extraordinaria.
+No se sabe gran cosa del Pokérus, salvo que es una forma de vida microscópica que infecta a los Pokémon.\nAl parecer, los Pokémon infectados crecen de una forma extraordinaria.
+Gracias por esperar.\nTu equipo Pokémon ha recobrado toda su energía.
+Gracias por esperar.\nTu equipo Pokémon ha recobrado toda su energía.
+¡Vuelve cuando quieras!
+¡Vuelve cuando quieras!
+¡Chaan!\wt[10]
+¡Chaan!\wt[10]
+¡Growwth!\wt[20]
+¡Growwth!\wt[20]
+\w[signskin4]\C[8]Ruta 28 Al oeste, Monte Plateado
+\w[signskin4]\C[8]Ruta 28 Al oeste, Monte Plateado
+¡Espera un momento!
+¡Espera un momento!
+Este camino lleva al Monte Plateado. Ahí habitan Pokémon demasiado fuertes. Tú todavía no estás preparado.\nSería mejor que lo dejaras correr.
+Este camino lleva al Monte Plateado. Ahí habitan Pokémon demasiado fuertes. Tú todavía no estás preparado.\nSería mejor que lo dejaras correr.
+Si
+Si
+No
+No

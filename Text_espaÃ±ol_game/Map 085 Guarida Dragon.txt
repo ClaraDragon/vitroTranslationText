@@ -8,8 +8,8 @@ El Santuario de ahí delante es el hogar del Maestro del clan de los dragones.\n
 El Santuario de ahí delante es el hogar del Maestro del clan de los dragones.\n¡No te está permitido pasar, eh!
 ¿Conoces al joven Lance?\nSe parece bastante a nuestro Maestro cuando era joven.\nLo llevan en la sangre...
 ¿Conoces al joven Lance?\nSe parece bastante a nuestro Maestro cuando era joven.\nLo llevan en la sangre...
-Draaaam...\wt[20]
-Draaaam...\wt[20]
+Ha pasado mucho tiempo desde que Lance obtuvo la aprobación del Maestro.\nNadie más lo había conseguido... hasta ahora.
+Ha pasado mucho tiempo desde que Lance obtuvo la aprobación del Maestro.\nNadie más lo había conseguido... hasta ahora.
 \tg[Sakura]No muchos pasan la prueba, joven.\nId con cuidado.
 \tg[Sakura]No muchos pasan la prueba, joven.\nId con cuidado.
 Vaya, ¿venís a recibir el honor de la Guarida Dragón?
@@ -22,8 +22,8 @@ Mi nombre es Sakura, de las Chicas Kimono.
 \tg[Sakura]Ya que venís a pedir tal honor, os voy a dar esto como ayuda.
 \tg[Sakura]Os deseo suerte.
 \tg[Sakura]Os deseo suerte.
-Ha pasado mucho tiempo desde que Lance obtuvo la aprobación del Maestro.\nNadie más lo había conseguido... hasta ahora.
-Ha pasado mucho tiempo desde que Lance obtuvo la aprobación del Maestro.\nNadie más lo había conseguido... hasta ahora.
+Draaaam...\wt[20]
+Draaaam...\wt[20]
 Es alguien que no conocemos.
 Es alguien que no conocemos. 
 Lena y Lin
@@ -50,14 +50,6 @@ Parece que Débora ha aprendido de ti una lección inestimable.\nComo abuelo suy
 Parece que Débora ha aprendido de ti una lección inestimable.\nComo abuelo suyo, te lo agradezco.
 Los Pokémon dragón son el símbolo de nuestro clan.\nHas demostrado que podemos darte uno.
 Los Pokémon dragón son el símbolo de nuestro clan.\nHas demostrado que podemos darte uno.
-¡No deberías estar aquí, piltrafilla!
-¡No deberías estar aquí, piltrafilla!
-¡Maldición! ¡Perdí!
-¡Maldición! ¡Perdí!
-Pronto conseguiré el permiso del Maestro para poder usar más dragones.
-Pronto conseguiré el permiso del Maestro para poder usar más dragones.
-Cuando lo tenga, seré una admirable Entrenadora de dragones y ganaré la aprobación del Maestro.
-Cuando lo tenga, seré una admirable Entrenadora de dragones y ganaré la aprobación del Maestro.
 \tg[\v[12]]... Vaya, \PN...
 \tg[\v[12]]... Vaya, \PN...
 \tg[\v[12]]Sí, estoy entrenando aquí. Debe parecerte un poco raro...\nPero no me importa. De todas formas, ahora mismo mis Pokémon no podrían vencerte.
@@ -104,6 +96,14 @@ Cuando lo tenga, seré una admirable Entrenadora de dragones y ganaré la aproba
 \tg[\v[12]]\PN...\nEsto ha sido una situación especial...\n¡Pero no ha cambiado nada!\n¡No pienso rendirme hasta que te derrote!
 \tg[\v[12]]Voy a fortalecer mis Pokémon y también... voy a fortalecer mi espíritu. \n¡Entonces volveré a enfrentarme a ti!...
 \tg[\v[12]]Voy a fortalecer mis Pokémon y también... voy a fortalecer mi espíritu. \n¡Entonces volveré a enfrentarme a ti!...
+¡No deberías estar aquí, piltrafilla!
+¡No deberías estar aquí, piltrafilla!
+¡Maldición! ¡Perdí!
+¡Maldición! ¡Perdí!
+Pronto conseguiré el permiso del Maestro para poder usar más dragones.
+Pronto conseguiré el permiso del Maestro para poder usar más dragones.
+Cuando lo tenga, seré una admirable Entrenadora de dragones y ganaré la aprobación del Maestro.
+Cuando lo tenga, seré una admirable Entrenadora de dragones y ganaré la aprobación del Maestro.
 \tg[Maestro]Mmm...
 \tg[Maestro]Mmm...
 \tg[Maestro]No necesitas explicarme por qué has venido.\nDébora te envía, ¿verdad? Esa chica siempre dando problemas...

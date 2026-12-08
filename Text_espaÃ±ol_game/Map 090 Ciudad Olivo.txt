@@ -1,21 +1,21 @@
 ﻿# Maps grouped under: Ciudad Olivo (Highest ID: 90)
 [Map90]
+\w[signskin]Faro de Ciudad Olivo.\nTambién conocido como el Faro Brillante.
+\w[signskin]Faro de Ciudad Olivo.\nTambién conocido como el Faro Brillante.
 Ver tantos Wingull me recuerda a la costa de Hoenn, donde tuve un viejo amor con un apuesto marinero.\nEscuché que ha vuelto a las andadas y ahora lleva un ferri...
 Ver tantos Wingull me recuerda a la costa de Hoenn, donde tuve un viejo amor con un apuesto marinero.\nEscuché que ha vuelto a las andadas y ahora lleva un ferri...
 ¡A ver si me viene a ver algún día!
 ¡A ver si me viene a ver algún día!
-\w[signskin]Faro de Ciudad Olivo.\nTambién conocido como el Faro Brillante.
-\w[signskin]Faro de Ciudad Olivo.\nTambién conocido como el Faro Brillante.
-¡Zliii!
-¡Zliii!
 ¡Perfecto! ¡Contigo completamos el embarque!
 ¡Perfecto! ¡Contigo completamos el embarque!
-Me gusta salir a dar un paseo con mi esposa de vez en cuando, me distrae de los horrores de mi trabajo.
-Me gusta salir a dar un paseo con mi esposa de vez en cuando, me distrae de los horrores de mi trabajo.
-\w[signskin2]\C[10]Ciudad Olivo.\nLa ciudad de la brisa marina.
-\w[signskin2]\C[10]Ciudad Olivo.\nLa ciudad de la brisa marina.
+¡Zliii!
+¡Zliii!
 \w[menuskin]\C[8]Es un lienzo a medio pintar.
 \w[menuskin]\C[8]Es un lienzo a medio pintar.
+\w[signskin2]\C[10]Ciudad Olivo.\nLa ciudad de la brisa marina.
+\w[signskin2]\C[10]Ciudad Olivo.\nLa ciudad de la brisa marina.
+Me gusta salir a dar un paseo con mi esposa de vez en cuando, me distrae de los horrores de mi trabajo.
+Me gusta salir a dar un paseo con mi esposa de vez en cuando, me distrae de los horrores de mi trabajo.
 Hola, ¿cómo está mi Meowth?
 Hola, ¿cómo está mi Meowth?
 Mis Meowth tienen mucho más estilo, pero estos tienen un aura muy única...
@@ -26,12 +26,6 @@ Mis Meowth tienen mucho más estilo, pero estos tienen un aura muy única...
 ¿De verdad no quieres cambiarlo? ¡Vaya!
 ¡Qué guay! ¡Muchas gracias!
 ¡Qué guay! ¡Muchas gracias!
-¡No te montes películas, Óscar! ¡Que te vas dos días a por marisco!
-¡No te montes películas, Óscar! ¡Que te vas dos días a por marisco!
-Mi marido es demasiado bueno como para trabajar en el café.\nLos marineros lo insultan y tengo que llegar yo a repartir leña.
-Mi marido es demasiado bueno como para trabajar en el café.\nLos marineros lo insultan y tengo que llegar yo a repartir leña.
-\w[signskin4]\C[8]Café Olivo.\nHoy: Café \nMañana: Café pero peor
-\w[signskin4]\C[8]Café Olivo.\nHoy: Café \nMañana: Café pero peor
 \tg[Rika]¡Anda! Al final has venido.
 \tg[Rika]¡Anda! Al final has venido.
 \tg[Rika]Me pillas pintando estas vistas. Desde que me quedé tirada en el puerto de Ciudad Carmín le he pillado el gusto a los puertos...
@@ -60,22 +54,36 @@ Mi marido es demasiado bueno como para trabajar en el café.\nLos marineros lo i
 \tg[Rika]¡Ey, fan!\n¿Qué tal te va todo?
 \tg[Rika]Espero que te esté gustando esa Pulsera Z que te di.\n¡Yo soy muy fan de usar Arrumaco Sideral!
 \tg[Rika]Espero que te esté gustando esa Pulsera Z que te di.\n¡Yo soy muy fan de usar Arrumaco Sideral!
-El señorito tiene un rancho de Meowth en su hogar.\nEsperemos que encuentre algún especimen nuevo en esta región.
-El señorito tiene un rancho de Meowth en su hogar.\nEsperemos que encuentre algún especimen nuevo en esta región.
+\w[signskin4]\C[8]Café Olivo.\nHoy: Café \nMañana: Café pero peor
+\w[signskin4]\C[8]Café Olivo.\nHoy: Café \nMañana: Café pero peor
+Mi marido es demasiado bueno como para trabajar en el café.\nLos marineros lo insultan y tengo que llegar yo a repartir leña.
+Mi marido es demasiado bueno como para trabajar en el café.\nLos marineros lo insultan y tengo que llegar yo a repartir leña.
+¡No te montes películas, Óscar! ¡Que te vas dos días a por marisco!
+¡No te montes películas, Óscar! ¡Que te vas dos días a por marisco!
 ¡Oh! ¿Ya entrenas Pokémon a tu edad?\nPárate y disfruta de la belleza del mar.
 ¡Oh! ¿Ya entrenas Pokémon a tu edad?\nPárate y disfruta de la belleza del mar.
 ¿No te dan ganas de cantar?\nMatarile, rile, ron... ¡chimpón!
 ¿No te dan ganas de cantar?\nMatarile, rile, ron... ¡chimpón!
-Amor, si vuelvo sano y salvo para volver a pisar Ciudad Olivo... Por favor, vayamos a vivir juntos, ¿vale?
-Amor, si vuelvo sano y salvo para volver a pisar Ciudad Olivo... Por favor, vayamos a vivir juntos, ¿vale?
+El señorito tiene un rancho de Meowth en su hogar.\nEsperemos que encuentre algún especimen nuevo en esta región.
+El señorito tiene un rancho de Meowth en su hogar.\nEsperemos que encuentre algún especimen nuevo en esta región.
 \w[signskin]Gimnasio Pokémon de Ciudad Olivo.\nLíder: Yasmina, la Chica de Acero.
 \w[signskin]Gimnasio Pokémon de Ciudad Olivo.\nLíder: Yasmina, la Chica de Acero.
-Meow.
-Meow.
+Amor, si vuelvo sano y salvo para volver a pisar Ciudad Olivo... Por favor, vayamos a vivir juntos, ¿vale?
+Amor, si vuelvo sano y salvo para volver a pisar Ciudad Olivo... Por favor, vayamos a vivir juntos, ¿vale?
 Las calles oscuras son muy peligrosas por la noche.
 Las calles oscuras son muy peligrosas por la noche.
 Pero, si es noche cerrada, ¡el mar es aún más traicionero!\nSi no les guiara la luz del faro, los barcos no podrían navegar.
 Pero, si es noche cerrada, ¡el mar es aún más traicionero!\nSi no les guiara la luz del faro, los barcos no podrían navegar.
+Meow.
+Meow.
+Eso que tienes es un Pokégear, ¿verdad?\nDesde él puedes hacer muchas cosas chulas...
+Eso que tienes es un Pokégear, ¿verdad?\nDesde él puedes hacer muchas cosas chulas...
+Mi madre no me lo compra porque tiene redes sociales y le dan miedo, ¡vaya carroza!
+Mi madre no me lo compra porque tiene redes sociales y le dan miedo, ¡vaya carroza!
+¡Me gusta mucho la comida que sirven en el café!\nLo unico que me desagrada son los marineros que suelen llegar al lugar...
+¡Me gusta mucho la comida que sirven en el café!\nLo unico que me desagrada son los marineros que suelen llegar al lugar...
+¡No paran de molestarme!
+¡No paran de molestarme!
 \tg[Sabrina]A veces me entran ganas de ver barcos.
 \tg[Sabrina]A veces me entran ganas de ver barcos.
 \tg[Sabrina]Y... intercambiar mi número de teléfono contigo también puede ser divertido, ¿me lo das?
@@ -94,26 +102,18 @@ Sabrina
 \tg[Sabrina]¡Ha quedado perfecta!
 \tg[Sabrina]¿Qué? Vaya... Con lo guapos que habríamos quedado...
 \tg[Sabrina]¿Qué? Vaya... Con lo guapos que habríamos quedado...
-¡Me gusta mucho la comida que sirven en el café!\nLo unico que me desagrada son los marineros que suelen llegar al lugar...
-¡Me gusta mucho la comida que sirven en el café!\nLo unico que me desagrada son los marineros que suelen llegar al lugar...
-¡No paran de molestarme!
-¡No paran de molestarme!
-Eso que tienes es un Pokégear, ¿verdad?\nDesde él puedes hacer muchas cosas chulas...
-Eso que tienes es un Pokégear, ¿verdad?\nDesde él puedes hacer muchas cosas chulas...
-Mi madre no me lo compra porque tiene redes sociales y le dan miedo, ¡vaya carroza!
-Mi madre no me lo compra porque tiene redes sociales y le dan miedo, ¡vaya carroza!
-Esta melodía me hace sentir relajado.
-Esta melodía me hace sentir relajado.
-¿Qué quieres? ¿Te ha enviado ese viejo de Ciudad Cerezo?\n...\n¡Que venga él a por sus cosas!
-¿Qué quieres? ¿Te ha enviado ese viejo de Ciudad Cerezo?\n...\n¡Que venga él a por sus cosas!
-\w[signskin]Puerto Olivo.\nMuelle del Ferri.
-\w[signskin]Puerto Olivo.\nMuelle del Ferri.
 Me fascina ir al café de la ciudad, especialmente cuando hay chicas guapas... \n...\nAunque algunas después me insulten.
 Me fascina ir al café de la ciudad, especialmente cuando hay chicas guapas... \n...\nAunque algunas después me insulten.
-Kazam.
-Kazam.
+\w[signskin]Puerto Olivo.\nMuelle del Ferri.
+\w[signskin]Puerto Olivo.\nMuelle del Ferri.
+¿Qué quieres? ¿Te ha enviado ese viejo de Ciudad Cerezo?\n...\n¡Que venga él a por sus cosas!
+¿Qué quieres? ¿Te ha enviado ese viejo de Ciudad Cerezo?\n...\n¡Que venga él a por sus cosas!
+Esta melodía me hace sentir relajado.
+Esta melodía me hace sentir relajado.
 Me voy a hacer una parrillada gracias a Sizzlipede.\n(No se lo digas, pero él va a ser la parrillada)
 Me voy a hacer una parrillada gracias a Sizzlipede.\n(No se lo digas, pero él va a ser la parrillada)
+Kazam.
+Kazam.
 Sí
 Sí
 No

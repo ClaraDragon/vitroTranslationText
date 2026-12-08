@@ -1,0 +1,9 @@
+﻿# Maps grouped under: Monte Plateado (Highest ID: 159)
+[Map159]
+...
+...
+[Map160]
+¡Buur!\wt[20]
+¡Buur!\wt[20]
+\sh¡Moool!\wt[15]
+\sh¡Moool!\wt[15]

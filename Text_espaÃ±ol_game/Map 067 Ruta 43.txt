@@ -26,14 +26,14 @@ A saber qué está pasando en el Lago de la Furia, está todo lleno de hombres d
 A saber qué está pasando en el Lago de la Furia, está todo lleno de hombres de negro...
 \w[signskin4]\C[8]Ruta 43.\nAl norte, Lago de la Furia\nAl sur, Pueblo Caoba
 \w[signskin4]\C[8]Ruta 43.\nAl norte, Lago de la Furia\nAl sur, Pueblo Caoba
-\sh¡Poli!\wt[20]
-\sh¡Poli!\wt[20]
 ¡Oye! ¡Este es mi lugar secreto! ¡Fuera de aquí, cotilla!
 ¡Oye! ¡Este es mi lugar secreto! ¡Fuera de aquí, cotilla!
 Mi Nidoking lo ha hecho muy bien.
 Mi Nidoking lo ha hecho muy bien.
 Es bueno que a la gente le gusten distintos tipos de Pokémon. No solo se trata de tener el más fuerte.
 Es bueno que a la gente le gusten distintos tipos de Pokémon. No solo se trata de tener el más fuerte.
+\sh¡Poli!\wt[20]
+\sh¡Poli!\wt[20]
 \w[signskin3]\C[8]Pistas para Entrenadores:\nExisten compatibilidades entre los distintos tipos de Pokémon.
 \w[signskin3]\C[8]Pistas para Entrenadores:\nExisten compatibilidades entre los distintos tipos de Pokémon.
 \w[signskin3]\C[8]Que un Pokémon tenga un nivel muy alto no significa que vaya a ganar.\nEs necesario conocer los puntos fuertes y débiles de cada Pokémon.

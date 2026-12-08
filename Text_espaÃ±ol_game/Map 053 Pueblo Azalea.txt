@@ -1,13 +1,13 @@
 ﻿# Maps grouped under: Pueblo Azalea (Highest ID: 53)
 [Map53]
-\w[signskin]Pozo Slowpoke.\nTambién conocido como Pozo Lluvia.
-\w[signskin]Pozo Slowpoke.\nTambién conocido como Pozo Lluvia.
-\w[signskin]Los nativos creen que el bostezo de Slowpoke invoca la lluvia, pues se cuenta que, hace 400 años, fue la solución para acabar con una gran sequía.
-\w[signskin]Los nativos creen que el bostezo de Slowpoke invoca la lluvia, pues se cuenta que, hace 400 años, fue la solución para acabar con una gran sequía.
 Si atajas por Pueblo Azalea llegarás al Encinar, pero estos arbolitos te impiden pasar.
 Si atajas por Pueblo Azalea llegarás al Encinar, pero estos arbolitos te impiden pasar.
 Los Pokémon del Carbonero pueden cortar árboles de tronco fino, así que si de verdad lo necesitas puedes visitarlo.
 Los Pokémon del Carbonero pueden cortar árboles de tronco fino, así que si de verdad lo necesitas puedes visitarlo.
+\w[signskin]Pozo Slowpoke.\nTambién conocido como Pozo Lluvia.
+\w[signskin]Pozo Slowpoke.\nTambién conocido como Pozo Lluvia.
+\w[signskin]Los nativos creen que el bostezo de Slowpoke invoca la lluvia, pues se cuenta que, hace 400 años, fue la solución para acabar con una gran sequía.
+\w[signskin]Los nativos creen que el bostezo de Slowpoke invoca la lluvia, pues se cuenta que, hace 400 años, fue la solución para acabar con una gran sequía.
 ¿Sabes algo sobre las colas de Slowpoke? ¡Dicen que están para chuparse los dedos!
 ¿Sabes algo sobre las colas de Slowpoke? ¡Dicen que están para chuparse los dedos!
 <ac>- Mensaje patrocinado por Rocket Associated Commerce -
@@ -34,8 +34,6 @@ Te prometo que esta vez seré mucho más cuidadoso cuando salga con Spinarak.
 \w[signskin5]Casa del Carbonero.\nLos Farfetch'd se encargan de conseguir el material para el carbón.
 No, no es nada... Es que entrar ahí es muy peligroso, por eso estoy de guardia.\n¿A que soy un buen samaritano?
 No, no es nada...  Es que entrar ahí es muy peligroso, por eso estoy de guardia.\n¿A que soy un buen samaritano?
-No tengo nada que decir por el momento así que disfruta de este baile.
-No tengo nada que decir por el momento así que disfruta de este baile.
 ¿Pero tú quién eres? ¿Es que no sabes quiénes somos?\n¡Tienes el honor de cruzarte con el Team Rocket!
 ¿Pero tú quién eres? ¿Es que no sabes quiénes somos?\n¡Tienes el honor de cruzarte con el Team Rocket!
 ¡¿Qué?! ¿Que si no nos habíamos disuelto?\n¡No nos vengas con cuentos! Disueltos nosotros... ¡Ja!
@@ -72,18 +70,20 @@ Pero tú no pintas nada en nuestros planes, así que...
 \tg[\v[12]]No creas que somos amigos o algo por el estilo, solo quiero acabar con estos inútiles del Team Rocket.
 \tg[\v[12]]Te espero en el pozo.
 \tg[\v[12]]Te espero en el pozo.
-\w[signskin]Gimnasio Pokémon de Pueblo Azalea. \nLíder: Antón, el sabelotodo de los Pokémon tipo Bicho.
-\w[signskin]Gimnasio Pokémon de Pueblo Azalea. \nLíder: Antón, el sabelotodo de los Pokémon tipo Bicho.
+No tengo nada que decir por el momento así que disfruta de este baile.
+No tengo nada que decir por el momento así que disfruta de este baile.
 ...\n... ... ...\n
 ...\n... ... ...\n
 <i>(Bostezo)...
 <i>(Bostezo)...
-\w[signskin5]Casa de César.\nTenaz artesano de las Poké Balls y experto en Bonguri.
-\w[signskin5]Casa de César.\nTenaz artesano de las Poké Balls y experto en Bonguri.
+\w[signskin]Gimnasio Pokémon de Pueblo Azalea. \nLíder: Antón, el sabelotodo de los Pokémon tipo Bicho.
+\w[signskin]Gimnasio Pokémon de Pueblo Azalea. \nLíder: Antón, el sabelotodo de los Pokémon tipo Bicho.
 ¡Lo sabía! ¡César está hecho un máquina!
 ¡Lo sabía! ¡César está hecho un máquina!
 César siempre ha sido un grande, pero la edad le pasa factura a todo el mundo...
 César siempre ha sido un grande, pero la edad le pasa factura a todo el mundo... 
+\w[signskin5]Casa de César.\nTenaz artesano de las Poké Balls y experto en Bonguri.
+\w[signskin5]Casa de César.\nTenaz artesano de las Poké Balls y experto en Bonguri.
 \w[signskin2]\C[10]Pueblo Azalea.\nGente y Pokémon en armonía.
 \w[signskin2]\C[10]Pueblo Azalea.\nGente y Pokémon en armonía.
 ¿Sabías que César es experto en la fabricación tradicional de Poké Balls?

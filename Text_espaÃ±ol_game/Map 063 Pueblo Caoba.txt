@@ -1,7 +1,5 @@
 ﻿# Maps grouped under: Pueblo Caoba (Highest ID: 63)
 [Map63]
-Esta melodía me pone muy nostálgico.
-Esta melodía me pone muy nostálgico.
 ¿Qué tal, joven? Veo que no eres de Pueblo Caoba.\n¡Por no ser de aquí, deberías probar los caramelos raros del pueblo!
 ¿Qué tal, joven? Veo que no eres de Pueblo Caoba.\n¡Por no ser de aquí, deberías probar los caramelos raros del pueblo!
 ¿Qué? ¿¡De verdad quieres caramelos!?\n¡Qué bien!
@@ -20,6 +18,8 @@ No tienes suficiente dinero, hombre. Ahorra un poco y vuelve.
 No tienes suficiente dinero, hombre. Ahorra un poco y vuelve.
 Oh, de acuerdo... ¡Recuerda que son muy raros, eh!
 Oh, de acuerdo... ¡Recuerda que son muy raros, eh!
+Esta melodía me pone muy nostálgico.
+Esta melodía me pone muy nostálgico.
 \w[signskin2]\C[10]Pueblo Caoba.\nEl hogar de los ninjas.
 \w[signskin2]\C[10]Pueblo Caoba.\nEl hogar de los ninjas.
 ¡Pueblo Caoba! ¡El hogar de los ninjas!\n¿Cómo? ¿Que por qué no hay ninjas?
@@ -50,32 +50,32 @@ Eres una persona interesante, debo admitirlo. Ojalá ser así de fuerte...
 ¡Los Magikarp han vuelto al Lago de la Furia! \nPor fin podemos volver a pescar y tomar sopita.
 ¿Vas a visitar el lago?\n¡Ten cuidado, que hay Gyarados de muy mal café!
 ¿Vas a visitar el lago?\n¡Ten cuidado, que hay Gyarados de muy mal café!
+\tg[Lance]¿Qué, figura? ¿Me ayudarás?
+\tg[Lance]¿Qué, figura? ¿Me ayudarás?
+\tg[Lance]¡Oh...! Em, si cambias de opinión pues... Estaré aquí, supongo.
+\tg[Lance]¡Oh...! Em, si cambias de opinión pues... Estaré aquí, supongo.
+Eh, ¿quieres entrar a la tienda?
+Eh, ¿quieres entrar a la tienda?
+Pues date media vuelta. Aquí se está cociendo algo...
+Pues date media vuelta. Aquí se está cociendo algo...
+¡Ya decía yo que me sonabas de algo!\nEres \PN, ¿verdad? He escuchado muchas cosas sobre ti.
+¡Ya decía yo que me sonabas de algo!\nEres \PN, ¿verdad? He escuchado muchas cosas sobre ti.
+\tg[Lance]Me llamo Lance, y me dedico a los combates profesionalmente.\nAlgunos dicen que soy muy bueno. Je.
+\tg[Lance]Me llamo Lance, y me dedico a los combates profesionalmente.\nAlgunos dicen que soy muy bueno. Je.
+\tg[Lance]Los rumores dicen que tienes madera para los combates.\n¿Me ayudarías a investigar este lugar?
+\tg[Lance]Los rumores dicen que tienes madera para los combates.\n¿Me ayudarías a investigar este lugar?
+\tg[Lance]¡Claro, ese es el espíritu!\nTe necesito para echar un vistazo por aquí.
+\tg[Lance]¡Claro, ese es el espíritu!\nTe necesito para echar un vistazo por aquí.
+\tg[Lance]Unas ondas de radio muy específicas están siendo emitidas desde esta tienda, ¡y creo que están forzando a los Magikarp a evolucionar!
+\tg[Lance]Unas ondas de radio muy específicas están siendo emitidas desde esta tienda, ¡y creo que están forzando a los Magikarp a evolucionar!
+\tg[Lance]Estaré esperándote dentro. ¡Nos vemos ahora, figura!
+\tg[Lance]Estaré esperándote dentro. ¡Nos vemos ahora, figura!
 ¡Visita la tienda de la abuela!\nNo vende nada especial, pero ya puestos a comprar... ¡Cómpraselo a ella, hombre!
 ¡Visita la tienda de la abuela!\nNo vende nada especial, pero ya puestos a comprar...  ¡Cómpraselo a ella, hombre!
 ¿Has visto a los misteriosos hombres de negro? \nNo, leñe. No los de las pelis.
 ¿Has visto a los misteriosos hombres de negro? \nNo, leñe. No los de las pelis.
 Aparentemente están usando ondas extrañas por el Lago de la Furia...
 Aparentemente están usando ondas extrañas por el Lago de la Furia...
-\tg[Lance]¿Qué, figura? ¿Me ayudarás?
-\tg[Lance]¿Qué, figura? ¿Me ayudarás?
-\tg[Lance]¡Oh...! Em, si cambias de opinión pues... Estaré aquí, supongo.
-\tg[Lance]¡Oh...! Em, si cambias de opinión pues... Estaré aquí, supongo.
-Eh, ¿quieres entrar a la tienda?
-Eh, ¿quieres entrar a la tienda?
-Pues date media vuelta. Aquí se está cociendo algo...
-Pues date media vuelta. Aquí se está cociendo algo...
-¡Ya decía yo que me sonabas de algo!\nEres \PN, ¿verdad? He escuchado muchas cosas sobre ti.
-¡Ya decía yo que me sonabas de algo!\nEres \PN, ¿verdad? He escuchado muchas cosas sobre ti.
-\tg[Lance]Me llamo Lance, y me dedico a los combates profesionalmente.\nAlgunos dicen que soy muy bueno. Je.
-\tg[Lance]Me llamo Lance, y me dedico a los combates profesionalmente.\nAlgunos dicen que soy muy bueno. Je.
-\tg[Lance]Los rumores dicen que tienes madera para los combates.\n¿Me ayudarías a investigar este lugar?
-\tg[Lance]Los rumores dicen que tienes madera para los combates.\n¿Me ayudarías a investigar este lugar?
-\tg[Lance]¡Claro, ese es el espíritu!\nTe necesito para echar un vistazo por aquí.
-\tg[Lance]¡Claro, ese es el espíritu!\nTe necesito para echar un vistazo por aquí.
-\tg[Lance]Unas ondas de radio muy específicas están siendo emitidas desde esta tienda, ¡y creo que están forzando a los Magikarp a evolucionar!
-\tg[Lance]Unas ondas de radio muy específicas están siendo emitidas desde esta tienda, ¡y creo que están forzando a los Magikarp a evolucionar!
-\tg[Lance]Estaré esperándote dentro. ¡Nos vemos ahora, figura!
-\tg[Lance]Estaré esperándote dentro. ¡Nos vemos ahora, figura!
 \tg[Fredo]Oh, eres tú...\nYa que has venido hasta aquí, ¿quieres hacerte una foto conmigo?
 \tg[Fredo]Oh, eres tú...\nYa que has venido hasta aquí, ¿quieres hacerte una foto conmigo?
 \tg[Fredo]Vale, pero antes de hacer la foto, voy a darte un consejo.\nCuando te saques una foto, tienes que aguantar la respiración, sacar pecho y sonreír.\n¡Vamos allá!

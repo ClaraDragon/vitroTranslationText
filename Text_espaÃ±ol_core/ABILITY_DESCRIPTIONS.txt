@@ -635,3 +635,5 @@ Potencia los movimientos de tipo Fuego.
 Potencia los movimientos de tipo Fuego.
 Reduce a la mitad el daño provocado por los movimientos de contacto.
 Reduce a la mitad el daño provocado por los movimientos de contacto.
+Aumenta su Ataque Especial al entrar en combate.
+Aumenta su Ataque Especial al entrar en combate.

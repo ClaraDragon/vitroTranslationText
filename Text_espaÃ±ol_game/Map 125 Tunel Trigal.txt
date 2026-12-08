@@ -1,7 +1,5 @@
 ﻿# Maps grouped under: Tunel Trigal (Highest ID: 125)
 [Map125]
-¡Vuelve mañana si quieres hacer otro intercambio!
-¡Vuelve mañana si quieres hacer otro intercambio!
 Solo corto el pelo a un Pokémon por día. Está bien clarito en mi tarifa.
 Solo corto el pelo a un Pokémon por día. Está bien clarito en mi tarifa.
 ¡Bienvenidos! ¡Yo dirijo la Peluquería Pokémon!
@@ -26,18 +24,12 @@ Soy el mayor y el más experto de los hermanos Peluquín.\nPuedo poner bien guap
 \w[menuskin]\C[8]\v[2] parece un poco más contento.
 Necesitarás más dinero, compadre.
 Necesitarás más dinero, compadre.
-\tg[\v[14]]¡Voy a curar a tu equipo Pokémon!
-\tg[\v[14]]¡Voy a curar a tu equipo Pokémon!
+¡Vuelve mañana si quieres hacer otro intercambio!
+¡Vuelve mañana si quieres hacer otro intercambio!
 ¡Frou!\wt[10]
 ¡Frou!\wt[10]
-Siento que el siguiente no va a quedarme tan bien, así que voy a parar por hoy.\nHay que darle tiempo al arte.
-Siento que el siguiente no va a quedarme tan bien, así que voy a parar por hoy.\nHay que darle tiempo al arte.
-¡Bienvenidos a la Peluquería Pokémon!
-¡Bienvenidos a la Peluquería Pokémon!
-Soy el menor de los hermanos Peluquín y mi tarifa es muy asequible.\nPuedo poner guapos a tus Pokémon por solo 300 $.
-Soy el menor de los hermanos Peluquín y mi tarifa es muy asequible.\nPuedo poner guapos a tus Pokémon por solo 300 $.
-\gCon un buen corte de pelo tendrán mucho mejor aspecto y además te tendrán más cariño. \n¿Qué? ¿Quieres que me encargue de ellos?
-\gCon un buen corte de pelo tendrán mucho mejor aspecto y además te tendrán más cariño. \n¿Qué? ¿Quieres que me encargue de ellos?
+\tg[\v[14]]¡Voy a curar a tu equipo Pokémon!
+\tg[\v[14]]¡Voy a curar a tu equipo Pokémon!
 ¡Te doy la bienvenida! Yo puedo cambiar la Poké Ball de un pokémon por otra distinta.
 ¡Te doy la bienvenida! Yo puedo cambiar la Poké Ball de un pokémon por otra distinta.
 \g¿Te gustaría probar? ¡Son solo 500$!
@@ -50,6 +42,16 @@ Soy el menor de los hermanos Peluquín y mi tarifa es muy asequible.\nPuedo pone
 \gSon 500 $, por favor.
 ¡Nos vemos! ¡Vuelve si quieres cambiar la Poké Ball de algún Pokémon!
 ¡Nos vemos! ¡Vuelve si quieres cambiar la Poké Ball de algún Pokémon!
+Siento que el siguiente no va a quedarme tan bien, así que voy a parar por hoy.\nHay que darle tiempo al arte.
+Siento que el siguiente no va a quedarme tan bien, así que voy a parar por hoy.\nHay que darle tiempo al arte.
+¡Bienvenidos a la Peluquería Pokémon!
+¡Bienvenidos a la Peluquería Pokémon!
+Soy el menor de los hermanos Peluquín y mi tarifa es muy asequible.\nPuedo poner guapos a tus Pokémon por solo 300 $.
+Soy el menor de los hermanos Peluquín y mi tarifa es muy asequible.\nPuedo poner guapos a tus Pokémon por solo 300 $.
+\gCon un buen corte de pelo tendrán mucho mejor aspecto y además te tendrán más cariño. \n¿Qué? ¿Quieres que me encargue de ellos?
+\gCon un buen corte de pelo tendrán mucho mejor aspecto y además te tendrán más cariño. \n¿Qué? ¿Quieres que me encargue de ellos?
+¡Buenas! ¿Te gustaría ver unas gangas?\nVendo objetos que no encontrarás en otras tiendas, pero las unidades son limitadas.
+¡Buenas! ¿Te gustaría ver unas gangas?\nVendo objetos que no encontrarás en otras tiendas, pero las unidades son limitadas.
 \tg[\v[14]]Me da un poco de cosa entrar ahí...
 \tg[\v[14]]Me da un poco de cosa entrar ahí...
 \tg[\v[14]]\PN, ¿podrás tú sola?
@@ -68,8 +70,6 @@ Soy el menor de los hermanos Peluquín y mi tarifa es muy asequible.\nPuedo pone
 \tg[\v[14]]¡Bien! ¡Listos y preparados!
 \tg[\v[14]]¡Suerte, \PN!
 \tg[\v[14]]¡Suerte, \PN!
-¡Buenas! ¿Te gustaría ver unas gangas?\nVendo objetos que no encontrarás en otras tiendas, pero las unidades son limitadas.
-¡Buenas! ¿Te gustaría ver unas gangas?\nVendo objetos que no encontrarás en otras tiendas, pero las unidades son limitadas.
 ¡Hola, chato! Vendo hierbitas medicinales más sanas que esas tonterías industriales que llaman "Pociones".
 ¡Hola, chato! Vendo hierbitas medicinales más sanas que esas tonterías industriales que llaman "Pociones".
 ¿Qué quieres?
@@ -88,8 +88,6 @@ Ahora llevo mi negocio sin problemas, aunque mis ataques de ira por culpa de aqu
 Ahora llevo mi negocio sin problemas, aunque mis ataques de ira por culpa de aquel incidente siguen surgiendo a veces...
 Bah, nada de lo que preocuparse. ¡Ahora a comprar, anda!
 Bah, nada de lo que preocuparse. ¡Ahora a comprar, anda!
-¡Trooob!\wt[10]
-¡Trooob!\wt[10]
 ¡Bienvenido a la Tienda de Cintas Exclusivas! \nPodría decirse que son... "Exclucintas".
 ¡Bienvenido a la Tienda de Cintas Exclusivas! \nPodría decirse que son... "Exclucintas".
 ¿Qué cinta te interesa?
@@ -114,32 +112,40 @@ Esta cinta es uno de los tesoros nacionales de la región de Sinnoh.\nSe podría
 \w[menuskin]\C[8]\PN le ha dado la \v[4] a su \v[2]!
 Sin embargo, no parece disponer de los fondos suficientes...
 Sin embargo, no parece disponer de los fondos suficientes...
+¡Trooob!\wt[10]
+¡Trooob!\wt[10]
+¡Si quieres, puedes hacerte una foto vestido de miembro del Team Rocket!
+¡Si quieres, puedes hacerte una foto vestido de miembro del Team Rocket!
+¡Hola! Bienvenidos al estudio de fotos de recuerdo.\n¡Este no es un estudio fotográfico cualquiera! ¡Si quieres, puedes hacerte una foto vestido de miembro del Team Rocket!
+¡Hola! Bienvenidos al estudio de fotos de recuerdo.\n¡Este no es un estudio fotográfico cualquiera! ¡Si quieres, puedes hacerte una foto vestido de miembro del Team Rocket!
+¿Qué? ¿Quieres una foto?
+¿Qué? ¿Quieres una foto?
+Cuando acabes de cambiarte, colócate delante de la cámara.
+Cuando acabes de cambiarte, colócate delante de la cámara.
+¡Allá va!\nPonte serio, con cara de haberte apoderado del mundo entero.
+¡Allá va!\nPonte serio, con cara de haberte apoderado del mundo entero.
+Ya está.\nPuedes ver la foto en el PC cuando quieras.
+Ya está.\nPuedes ver la foto en el PC cuando quieras.
+Bueno...\nQuizá sea mejor no sentirse identificado con el Team Rocket.
+Bueno...\nQuizá sea mejor no sentirse identificado con el Team Rocket.
 ¿Tienes en cuenta los tipos durante el combate? Si conoces bien los distintos tipos, rendirás más en combate.
 ¿Tienes en cuenta los tipos durante el combate?  Si conoces bien los distintos tipos, rendirás más en combate.
 ¡Oh, oh, oh!
 ¡Oh, oh, oh!
 Conozco todos los tipos de Pokémon.\n¡Pero yo solo uso un tipo!
 Conozco todos los tipos de Pokémon.\n¡Pero yo solo uso un tipo!
-¡Si quieres, puedes hacerte una foto vestido de miembro del Team Rocket!
-¡Si quieres, puedes hacerte una foto vestido de miembro del Team Rocket!
-¡Hola! Bienvenidos al estudio de fotos de recuerdo.\n¡Este no es un estudio fotográfico cualquiera! ¡Si quieres, puedes hacerte una foto vestido de miembro del Team Rocket!
-¡Hola! Bienvenidos al estudio de fotos de recuerdo.\n¡Este no es un estudio fotográfico cualquiera! ¡Si quieres, puedes hacerte una foto vestido de miembro del Team Rocket!
-¿Qué? ¿Quieres una foto?
-¿Qué? ¿Quieres una foto?
-Cuando acabes de cambiarte, colócate delante de la cámara.
-Cuando acabes de cambiarte, colócate delante de la cámara.
-¡Allá va!\nPonte serio, con cara de haberte apoderado del mundo entero.
-¡Allá va!\nPonte serio, con cara de haberte apoderado del mundo entero.
-Ya está.\nPuedes ver la foto en el PC cuando quieras.
-Ya está.\nPuedes ver la foto en el PC cuando quieras.
-Bueno...\nQuizá sea mejor no sentirse identificado con el Team Rocket.
-Bueno...\nQuizá sea mejor no sentirse identificado con el Team Rocket.
 Creo que tienes algunos Pokémon muy raros.\n¡Déjame verlos!
 Creo que tienes algunos Pokémon muy raros.\n¡Déjame verlos!
 ¡Bah! ¡He perdido! ¡Qué rabia me da!
 ¡Bah! ¡He perdido! ¡Qué rabia me da!
 ¿Tienes una Pokédex? Pues te daré una pista. El montañero de la Ruta 33, Luis, es un buen chico. Te llamará si ve algún Pokémon raro.
 ¿Tienes una Pokédex? Pues te daré una pista. El montañero de la Ruta 33, Luis, es un buen chico.  Te llamará si ve algún Pokémon raro.
+Ya nos habiamos quedado sin uniformes del Team Rocket.\nPero en el estudio de fotos tienen uniformes, así que les hemos birlado unos cuantos.
+Ya nos habiamos quedado sin uniformes del Team Rocket.\nPero en el estudio de fotos tienen uniformes, así que les hemos birlado unos cuantos.
+\w[menuskin]\C[8]La puerta está cerrada...
+\w[menuskin]\C[8]La puerta está cerrada...
+\w[menuskin]\C[8]\PN usá la Llave Sotáno.
+\w[menuskin]\C[8]\PN usá la Llave Sotáno.
 ¿Uh? ¿Tú también te has alistado?\nNo dejan de venir nuevos miembros para la misión de la Torre Radio. Si aún no tienes traje, tengo una oferta que no podrás rechazar.
 ¿Uh? ¿Tú también te has alistado?\nNo dejan de venir nuevos miembros para la misión de la Torre Radio. Si aún no tienes traje, tengo una oferta que no podrás rechazar.
 ¡Al rico traje!\n¡Dos por uno en trajes del Team Rocket!
@@ -154,26 +160,20 @@ Disfraz Team Rocket
 ¡Vaya! ¡Tú te lo pierdes!
 ¡Oye, te queda bastante bien!\nPero no te creas que solo por ir de esa guisa vas a aterrorizar a los habitantes de la ciudad.
 ¡Oye, te queda bastante bien!\nPero no te creas que solo por ir de esa guisa vas a aterrorizar a los habitantes de la ciudad.
-\w[menuskin]\C[8]La puerta está cerrada...
-\w[menuskin]\C[8]La puerta está cerrada...
-\w[menuskin]\C[8]\PN usá la Llave Sotáno.
-\w[menuskin]\C[8]\PN usá la Llave Sotáno.
-Ya nos habiamos quedado sin uniformes del Team Rocket.\nPero en el estudio de fotos tienen uniformes, así que les hemos birlado unos cuantos.
-Ya nos habiamos quedado sin uniformes del Team Rocket.\nPero en el estudio de fotos tienen uniformes, así que les hemos birlado unos cuantos.
-O sea, no hay nada mejor que ir de compras en el Túnel Trigal.\nEs lo más "in" del momento.
-O sea, no hay nada mejor que ir de compras en el Túnel Trigal.\nEs lo más "in" del momento.
 ¡Me han echado del casino!\nMi algoritmo de resolución para el Giravoltorb era demasiado bueno...
 ¡Me han echado del casino!\nMi algoritmo de resolución para el Giravoltorb era demasiado bueno...
 ¡Caray...!
 ¡Caray...!
 Supongo que debería actuar honradamente... ¡O no!
 Supongo que debería actuar honradamente... ¡O no!
-¡Hola! Aquí puedo ayudar a tus pokémon a reorganizar sus puntos de esfuerzo, a cambio de un módico precio, claro. ¿Quieres probar?
-¡Hola! Aquí puedo ayudar a tus pokémon a reorganizar sus puntos de esfuerzo, a cambio de un módico precio, claro. ¿Quieres probar?
-¿Con cual quieres reorganizar los Puntos de Esfuerzo?
-¿Con cual quieres reorganizar los Puntos de Esfuerzo?
-Oh, de acuerdo.
-Oh, de acuerdo.
+O sea, no hay nada mejor que ir de compras en el Túnel Trigal.\nEs lo más "in" del momento.
+O sea, no hay nada mejor que ir de compras en el Túnel Trigal.\nEs lo más "in" del momento.
+Le he hecho un tupé to' guapo y to' gangsta a mis Pokémon.
+Le he hecho un tupé to' guapo y to' gangsta a mis Pokémon.
+¡Ayyy!
+¡Ayyy!
+Los Pokémon serán más amigos tuyos si los llevas a cortarse el pelo.
+Los Pokémon serán más amigos tuyos si los llevas a cortarse el pelo.
 Supongo que has oído hablar de los adorables Pokémon Furfrou.\n¡Es una especie muy rara en estos lares! ¡Oui, oui!
 Supongo que has oído hablar de los adorables Pokémon Furfrou.\n¡Es una especie muy rara en estos lares! ¡Oui, oui!
 Si vienes con uno podría darle un estilo inspirado en pasarelas como la Semaine de la mode de Ciudad Luminalia.
@@ -200,12 +200,12 @@ Oh, no tienes dinero...
 ¡Mon dieu! ¿¡Cómo te atreves, Ratatta d'égout!?
 ¡Vuelve cuando desarrolles un buen gusto, cresson grillé!
 ¡Vuelve cuando desarrolles un buen gusto, cresson grillé! 
-Le he hecho un tupé to' guapo y to' gangsta a mis Pokémon.
-Le he hecho un tupé to' guapo y to' gangsta a mis Pokémon.
-¡Ayyy!
-¡Ayyy!
-Los Pokémon serán más amigos tuyos si los llevas a cortarse el pelo.
-Los Pokémon serán más amigos tuyos si los llevas a cortarse el pelo.
+¡Hola! Aquí puedo ayudar a tus pokémon a reorganizar sus puntos de esfuerzo, a cambio de un módico precio, claro. ¿Quieres probar?
+¡Hola! Aquí puedo ayudar a tus pokémon a reorganizar sus puntos de esfuerzo, a cambio de un módico precio, claro. ¿Quieres probar?
+¿Con cual quieres reorganizar los Puntos de Esfuerzo?
+¿Con cual quieres reorganizar los Puntos de Esfuerzo?
+Oh, de acuerdo.
+Oh, de acuerdo.
 Sí
 Sí
 No
@@ -231,20 +231,26 @@ Ninguna
 ¡Ji, ji, ji! ¿Así funcionas?
 ¡Ji, ji, ji! ¡Vaya combate!
 ¡Ji, ji, ji! ¡Vaya combate!
-\tg[Director]Me quedare aquí escondido hasta que las cosas se relajen, no soy entrenador. Cuento contigo para salvar la Torre Radio... ¡Y a todos los Pokémon del mundo!
-\tg[Director]Me quedare aquí escondido hasta que las cosas se relajen, no soy entrenador. Cuento contigo para salvar la Torre Radio... ¡Y a todos los Pokémon del mundo!
 Abandonaron este proyecto antes de terminarlo. Estoy buscando restos.
 Abandonaron este proyecto antes de terminarlo.  Estoy buscando restos.
 ¡Impresionante!
 ¡Impresionante!
 ¿Al Almacén Subterráneo? ¿Para qué quieres ir ahí? Ahí abajo no hay nada.
 ¿Al Almacén Subterráneo? ¿Para qué quieres ir ahí? Ahí abajo no hay nada.
+\tg[Director]Me quedare aquí escondido hasta que las cosas se relajen, no soy entrenador. Cuento contigo para salvar la Torre Radio... ¡Y a todos los Pokémon del mundo!
+\tg[Director]Me quedare aquí escondido hasta que las cosas se relajen, no soy entrenador. Cuento contigo para salvar la Torre Radio... ¡Y a todos los Pokémon del mundo!
 ¡Maldición! ¡No vas a ir más lejos! ¡Soy implacable con mis enemigos y con cualquier joven!
 ¡Maldición! ¡No vas a ir más lejos! ¡Soy implacable con mis enemigos y con cualquier joven!
 ¡Maldición!
 ¡Maldición!
 He perdido... ¡Que Giovanni me perdone!
 He perdido... ¡Que Giovanni me perdone!
+¡Ja, ja, ja! ¿Te lías con tanta llave? ¡Te contaré un secreto si me vences!
+¡Ja, ja, ja! ¿Te lías con tanta llave?  ¡Te contaré un secreto si me vences!
+¡Oooh...! Fallé.
+¡Oooh...! Fallé.
+Bien. ¡Una pista! Cambia el orden al pulsar los botones y cambiará la forma en que se abren y se cierran las puertas.
+Bien. ¡Una pista! Cambia el orden al pulsar los botones y cambiará la forma en que se abren y se cierran las puertas.
 \tg[Director]¿Alguien que no es del Team Rocket? ¡Aleluya!
 \tg[Director]¿Alguien que no es del Team Rocket?  ¡Aleluya!
 \tg[Director]¡Cuidado! Aun está por aquí.
@@ -265,12 +271,6 @@ He perdido... ¡Que Giovanni me perdone!
 \tg[Director]Te ruego que me ayudes. ¡Quién sabe lo que harían si se apoderaran de la emisora! \n¡Podrían hasta controlar a los Pokémon usando una señal especial!
 \tg[Director]Solo tú puedes ayudarme. Salva la Torre Radio... ¡Y a todos los Pokémon del mundo!
 \tg[Director]Solo tú puedes ayudarme. Salva la Torre Radio... ¡Y a todos los Pokémon del mundo!
-¡Ja, ja, ja! ¿Te lías con tanta llave? ¡Te contaré un secreto si me vences!
-¡Ja, ja, ja! ¿Te lías con tanta llave?  ¡Te contaré un secreto si me vences!
-¡Oooh...! Fallé.
-¡Oooh...! Fallé.
-Bien. ¡Una pista! Cambia el orden al pulsar los botones y cambiará la forma en que se abren y se cierran las puertas.
-Bien. ¡Una pista! Cambia el orden al pulsar los botones y cambiará la forma en que se abren y se cierran las puertas.
 ¡Qué me importa si te has perdido! Apareciste aquí, ¡eres solo una víctima!
 ¡Qué me importa si te has perdido! Apareciste aquí, ¡eres solo una víctima!
 ¡Seguro! Te crees genial, ¿verdad?
@@ -283,12 +283,6 @@ Debes de tener hielo en las venas para enfrentarte al Team Rocket.
 ¿Cómo ha sido?
 ¡Ve adonde quieras! ¡Lárgate! ¡No me importa!
 ¡Ve adonde quieras! ¡Lárgate! ¡No me importa!
-Una puerta se abre y otra se cierra.\n¡Seguro que no consigues llegar!
-Una puerta se abre y otra se cierra.\n¡Seguro que no consigues llegar!
-¡Caramba! ¡Perdí por mi indecisión!
-¡Caramba! ¡Perdí por mi indecisión!
-Tampoco lo sé... En cualquier caso, el último botón que hay que pulsar es el verde... creo.
-Tampoco lo sé... En cualquier caso, el último botón que hay que pulsar es el verde... creo.
 \tg[Komomo]Esperemos que seais capaces de sortear las defensas del Team Rocket...
 \tg[Komomo]Esperemos que seais capaces de sortear las defensas del Team Rocket...
 En menudo embrollo se ha metido ese hombre...
@@ -303,6 +297,18 @@ En menudo embrollo se ha metido ese hombre...
 \tg[Komomo]¡Maravilloso! Os concedo esto por si os es de ayuda.
 \tg[Komomo]Os deseo suerte.
 \tg[Komomo]Os deseo suerte.
+Una puerta se abre y otra se cierra.\n¡Seguro que no consigues llegar!
+Una puerta se abre y otra se cierra.\n¡Seguro que no consigues llegar!
+¡Caramba! ¡Perdí por mi indecisión!
+¡Caramba! ¡Perdí por mi indecisión!
+Tampoco lo sé... En cualquier caso, el último botón que hay que pulsar es el verde... creo.
+Tampoco lo sé... En cualquier caso, el último botón que hay que pulsar es el verde... creo.
+¡Dame todo lo que tengas!
+¡Dame todo lo que tengas!
+¡Piedad!
+¡Piedad!
+¡Robar y vender! ¡La base de todo acto criminal!
+¡Robar y vender! ¡La base de todo acto criminal!
 \tg[Protón]¿¡Tú otra vez!?\n¡Pero quieres dejar de meterte en nuestros asuntos!
 \tg[Protón]¿¡Tú otra vez!?\n¡Pero quieres dejar de meterte en nuestros asuntos!
 \tg[Protón]¿Y ahora vienes aquí para provocarme? \n¡Pues prepárate para conocer la ira de uno de los Ejecutivos del Team Rocket!
@@ -317,9 +323,3 @@ En menudo embrollo se ha metido ese hombre...
 \tg[Protón]¡Venciéndome a mí solo has conseguido que la ira del Team Rocket se acreciente!
 \tg[Protón]¿Quieres rescatar al director?\n¡Bah! Como si eso fuese a cambiar algo. Cuando nuestro jefe, Giovanni, vuelva, te arrepentirás de haberte puesto en nuestro camino.
 \tg[Protón]¿Quieres rescatar al director?\n¡Bah!  Como si eso fuese a cambiar algo. Cuando nuestro jefe, Giovanni, vuelva, te arrepentirás de haberte puesto en nuestro camino.
-¡Dame todo lo que tengas!
-¡Dame todo lo que tengas!
-¡Piedad!
-¡Piedad!
-¡Robar y vender! ¡La base de todo acto criminal!
-¡Robar y vender! ¡La base de todo acto criminal!

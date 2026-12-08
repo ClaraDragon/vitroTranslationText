@@ -1,17 +1,17 @@
 ﻿# Maps grouped under: Torre Batalla (Highest ID: 25)
 [Map25]
-¿Yo? Acabo de empezar en el mundillo de\nla música y aún no tengo mucho trabajo, por eso me paso por aquí de vez en cuando y echo unos combates.
-¿Yo? Acabo de empezar en el mundillo de\nla música y aún no tengo mucho trabajo, por eso me paso por aquí de vez en cuando y echo unos combates.
 Los combates en la Torre Batalla atraen a todo tipo de contrincantes; a veces vienen líderes de gimnasio y campeones de regiones lejanas, como Galar.
 Los combates en la Torre Batalla atraen a todo tipo de contrincantes; a veces vienen líderes de gimnasio y campeones de regiones lejanas, como Galar.
+¿Yo? Acabo de empezar en el mundillo de\nla música y aún no tengo mucho trabajo, por eso me paso por aquí de vez en cuando y echo unos combates.
+¿Yo? Acabo de empezar en el mundillo de\nla música y aún no tengo mucho trabajo, por eso me paso por aquí de vez en cuando y echo unos combates.
 La Torre Batalla es un lugar impresionante.\n¡He oído que hay sitios parecidos fuera de Johto!
 La Torre Batalla es un lugar impresionante.\n¡He oído que hay sitios parecidos fuera de Johto!
-¿Los combates de Pokémon te cautivan?\nPues bien, yo, un Tutor de movimientos, ¡voy a serte de gran ayuda!
-¿Los combates de Pokémon te cautivan?\nPues bien, yo, un Tutor de movimientos, ¡voy a serte de gran ayuda!
 Esto... Desde que descubrí la Torre Batalla, esto... no puedo relajarme nunca, ¿sabes?
 Esto... Desde que descubrí la Torre Batalla, esto... no puedo relajarme nunca, ¿sabes?
 Incluso cuando voy a pescar, ¿sabes? No tengo paciencia y tiro de la Caña enseguida para poder venir aquí, ¿sabes?
 Incluso cuando voy a pescar, ¿sabes? No tengo paciencia y tiro de la Caña enseguida para poder venir aquí, ¿sabes?
+¿Los combates de Pokémon te cautivan?\nPues bien, yo, un Tutor de movimientos, ¡voy a serte de gran ayuda!
+¿Los combates de Pokémon te cautivan?\nPues bien, yo, un Tutor de movimientos, ¡voy a serte de gran ayuda!
 Dáselo a un Pokémon con el que vayas a participar en algún concurso.\nSi yo fuera tú, me apuntaría sin pensarlo.
 Dáselo a un Pokémon con el que vayas a participar en algún concurso.\nSi yo fuera tú, me apuntaría sin pensarlo.
 ¿Viniste a apuntarte a algún concurso?\nPues voy a regalarte estos fantásticos Pokécubos para que te den suerte.
@@ -24,28 +24,28 @@ Dáselo a un Pokémon con el que vayas a participar en algún concurso.\nSi yo f
 ¡Pika, pika!\wt[10]
 ¡Te doy la bienvenida al Servicio de Intercambio!\n¿Quieres cambiar tus Puntos de Batalla por algún premio?
 ¡Te doy la bienvenida al Servicio de Intercambio!\n¿Quieres cambiar tus Puntos de Batalla por algún premio?
-¡Bienvenido a los Concursos Pokémon de la Torre Batalla, donde los Pokémon brillan con luz propia y hacen gala de talentos que ni sus Entrenadores conocían!
-¡Bienvenido a los Concursos Pokémon de la Torre Batalla, donde los Pokémon brillan con luz propia y hacen gala de talentos que ni sus Entrenadores conocían!
-¿Deseas participar?
-¿Deseas participar?
-¡En los Concurso Pokémon, cuatro Entrenadores muestran sus Pokémon al público y compiten para ver cuál es el mejor! ¡Emoción garantizada!
-¡En los Concurso Pokémon, cuatro Entrenadores muestran sus Pokémon al público y compiten para ver cuál es el mejor! ¡Emoción garantizada!
-En primer lugar, tu Pokémon deberá realizar su debut superando un Juicio de Aptitud.
-En primer lugar, tu Pokémon deberá realizar su debut superando un Juicio de Aptitud.
-Te recomendamos que elijas a tu mejor Pokémon y le des Pokécubos para potenciar características como su Carisma, su Dulzura, etc.
-Te recomendamos que elijas a tu mejor Pokémon y le des Pokécubos para potenciar características como su Carisma, su Dulzura, etc.
-Después tendrá lugar la Valoración de la Exhibición, donde tu Pokémon dispondrá de cinco turnos para exhibirse realizando movimientos que conozca para así ganarse el favor del público.
-Después tendrá lugar la Valoración de la Exhibición, donde tu Pokémon dispondrá de cinco turnos para exhibirse realizando movimientos que conozca para así ganarse el favor del público.
-¡Haz que tus movimientos encajen con el título del concurso y causarás auténtico furor en las masas!\n¡No dudes en aceptar el desafío!
-¡Haz que tus movimientos encajen con el título del concurso y causarás auténtico furor en las masas!\n¡No dudes en aceptar el desafío!
-¿Qué Pokémon escoges para el concurso de \v[3] nivel \v[2]?
-¿Qué Pokémon escoges para el concurso de \v[3] nivel \v[2]?
-¡Buena suerte!
-¡Buena suerte!
-Esperamos volver a verte pronto.
-Esperamos volver a verte pronto.
 ¡Je, je, je! ¡Todos parecen unos debiluchos! \nAunque... mejor no confiarse, que luego nos la dan con queso, ¿vale?\nPikachu, tú con cautela.
 ¡Je, je, je! ¡Todos parecen unos debiluchos! \nAunque... mejor no confiarse, que luego nos la dan con queso, ¿vale?\nPikachu, tú con cautela. 
+¡Bienvenido a los Concursos Pokémon de la Torre Batalla, donde los Pokémon brillan con luz propia y hacen gala de talentos que ni sus Entrenadores conocían!
+¡Bienvenido a los Concursos Pokémon de la Torre Batalla, donde los Pokémon brillan con luz propia y hacen gala de talentos que ni sus Entrenadores conocían!
+¿Deseas participar?
+¿Deseas participar?
+¡En los Concurso Pokémon, cuatro Entrenadores muestran sus Pokémon al público y compiten para ver cuál es el mejor! ¡Emoción garantizada!
+¡En los Concurso Pokémon, cuatro Entrenadores muestran sus Pokémon al público y compiten para ver cuál es el mejor! ¡Emoción garantizada!
+En primer lugar, tu Pokémon deberá realizar su debut superando un Juicio de Aptitud.
+En primer lugar, tu Pokémon deberá realizar su debut superando un Juicio de Aptitud.
+Te recomendamos que elijas a tu mejor Pokémon y le des Pokécubos para potenciar características como su Carisma, su Dulzura, etc.
+Te recomendamos que elijas a tu mejor Pokémon y le des Pokécubos para potenciar características como su Carisma, su Dulzura, etc.
+Después tendrá lugar la Valoración de la Exhibición, donde tu Pokémon dispondrá de cinco turnos para exhibirse realizando movimientos que conozca para así ganarse el favor del público.
+Después tendrá lugar la Valoración de la Exhibición, donde tu Pokémon dispondrá de cinco turnos para exhibirse realizando movimientos que conozca para así ganarse el favor del público.
+¡Haz que tus movimientos encajen con el título del concurso y causarás auténtico furor en las masas!\n¡No dudes en aceptar el desafío!
+¡Haz que tus movimientos encajen con el título del concurso y causarás auténtico furor en las masas!\n¡No dudes en aceptar el desafío!
+¿Qué Pokémon escoges para el concurso de \v[3] nivel \v[2]?
+¿Qué Pokémon escoges para el concurso de \v[3] nivel \v[2]?
+¡Buena suerte!
+¡Buena suerte!
+Esperamos volver a verte pronto.
+Esperamos volver a verte pronto.
 Te doy la bienvenida a la Torre Batalla.\nSoy la guía de las Salas de Combate Individual y Doble.
 Te doy la bienvenida a la Torre Batalla.\nSoy la guía de las Salas de Combate Individual y Doble.
 ¿Te atreves con las Salas de Combate?
@@ -86,10 +86,10 @@ Disculpa, pero no has guardado la partida al terminar el último combate.
 Disculpa, pero no has guardado la partida al terminar el último combate.
 Lo siento, pero el desafío ha sido cancelado.
 Lo siento, pero el desafío ha sido cancelado.
-¿Te apasionan los combates de Pokémon? Pues bien, yo, un Tutor de movimientos, voy a serte de gran ayuda!
-¿Te apasionan los combates de Pokémon? Pues bien, yo, un Tutor de movimientos, voy a serte de gran ayuda!
 ¡Hola! Aquí tu equipo Pokémon se recuper... \n¡Huy! Todo por la costumbre...\nHoy estoy aquí para pasármelo bien. Es mi día libre.
 ¡Hola! Aquí tu equipo Pokémon se recuper... \n¡Huy! Todo por la costumbre...\nHoy estoy aquí para pasármelo bien. Es mi día libre.
+¿Te apasionan los combates de Pokémon? Pues bien, yo, un Tutor de movimientos, voy a serte de gran ayuda!
+¿Te apasionan los combates de Pokémon? Pues bien, yo, un Tutor de movimientos, voy a serte de gran ayuda!
 ¿Los combates de Pokémon son tu vida? Pues bien, yo, un Tutor de movimientos, voy a serte de gran ayuda!
 ¿Los combates de Pokémon son tu vida? Pues bien, yo, un Tutor de movimientos, voy a serte de gran ayuda!
 Participar

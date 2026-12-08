@@ -38,14 +38,14 @@ Para llegar a la Liga Pokémon hay que pasar por la Calle Victoria. Pero la Call
 ¡No! ¡En esta batalla, no!
 Como en la pesca, con los Pokémon todo está perdido si uno se rinde.
 Como en la pesca, con los Pokémon todo está perdido si uno se rinde.
+¡Giri!\wt[20]
+¡Giri!\wt[20]
 ¡Guau! ¡Cuántas Medallas! Estoy impresionado. Pero no te basta solo con coleccionarlas, ¿verdad?
 ¡Guau! ¡Cuántas Medallas! Estoy impresionado.  Pero no te basta solo con coleccionarlas, ¿verdad?
 ¡Buena batalla!
 ¡Buena batalla!
 Las personas y los Pokémon se enriquecen con la experiencia. ¡No seas tan conformista!
 Las personas y los Pokémon se enriquecen con la experiencia. ¡No seas tan conformista!
-¡Giri!\wt[20]
-¡Giri!\wt[20]
 \w[signskin4]\C[8]Ruta 26.\nAl norte, Ruta 23\nAl suroeste, Ruta 27.
 \w[signskin4]\C[8]Ruta 26.\nAl norte, Ruta 23\nAl suroeste, Ruta 27.
 Estoy haciendo los últimos preparativos para la Liga Pokémon.
